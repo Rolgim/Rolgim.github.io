@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Getting to space · Classroom sheet</title>
+<meta name="description" content="Understand why a rocket is so big for so small a payload, why it has stages, and follow a crewed flight, from Apollo 11 to the ISS.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#14171A">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>
+(function(){
+  var d = document.documentElement, t, l;
+  try { t = localStorage.getItem('home-theme'); } catch(e){}
+  if (t === 'dark' || t === 'light') d.setAttribute('data-theme', t);
+  var m = /^#(en|fr)\b/.exec(location.hash || ''); l = m && m[1];
+  if (!l) try { l = localStorage.getItem('home-lang'); } catch(e){}
+  d.lang = (l === 'fr') ? 'fr' : 'en';
+})();
+</script>
+<link rel="stylesheet" href="parcours.css">
+</head>
+<body data-title-en="Getting to space · Classroom sheet" data-title-fr="Aller dans l’espace · Fiche pour la classe"
+  data-desc-en="Understand why a rocket is so big for so small a payload, why it has stages, and follow a crewed flight, from Apollo 11 to the ISS."
+  data-desc-fr="Comprendre pourquoi une fusée est si grosse pour une charge si petite, pourquoi elle a des étages, et suivre un vol habité, d’Apollo 11 à l’ISS.">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="fr">Aller au contenu</span></a>
+<header class="top">
+  <a class="mark" href="../" data-href="../#{l}">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#14171A"/><circle cx="20" cy="20" r="7" fill="#FFD21F"/><circle cx="44" cy="20" r="7" fill="#2F6FE4"/><circle cx="20" cy="44" r="7" fill="#2FA872"/><circle cx="44" cy="44" r="7" fill="#FF7A2F"/></svg>
+    <span><span data-l="en">Views from space</span><span data-l="fr">Regards depuis l’espace</span></span>
+  </a>
+  <nav class="crumbs" aria-label="Parcours">
+    <a href="frise.html" data-href="frise.html#{l}"><span data-l="en">Timeline</span><span data-l="fr">Frise</span></a>
+    <a href="./" data-href="./#{l}"><span data-l="en">Classroom sheets</span><span data-l="fr">Fiches pour la classe</span></a>
+  </nav>
+  <div class="tools">
+    <button type="button" id="b-lang" lang="fr" aria-label="Lire en français">FR</button>
+    <button type="button" id="b-theme" aria-label="Dark theme"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 1.5v10a5 5 0 0 1 0-10z" fill="currentColor"/></svg></button>
+  </div>
+</header>
+
+<main id="main" class="sheet" tabindex="-1">
+<p class="draft no-print" id="draft"><span data-l="en">Working version, not yet reviewed by a teacher. Comments are welcome (see “Source of these sheets” at the bottom of the page).</span><span data-l="fr">Version de travail, pas encore relue par un enseignant. Vos remarques sont les bienvenues (lien « Code source des fiches », en bas de page).</span></p>
+<div class="intro">
+<p class="kicker"><span data-l="en">Classroom sheet · 5 of 5</span><span data-l="fr">Fiche pour la classe · 5 sur 5</span></p>
+<h1><span data-l="en">Getting to space</span><span data-l="fr">Aller dans l’espace</span></h1>
+<p class="lede" data-l="en">Understand why a rocket is so big for so small a payload, why it has stages, and follow a crewed flight, from Apollo 11 to the ISS.</p><p class="lede" data-l="fr">Comprendre pourquoi une fusée est si grosse pour une charge si petite, pourquoi elle a des étages, et suivre un vol habité, d’Apollo 11 à l’ISS.</p>
+</div>
+<dl class="facts">
+<div><dt><span data-l="en">Level</span><span data-l="fr">Niveau</span></dt><dd><span data-l="en">ages 13 to 16</span><span data-l="fr">cycle 4, seconde</span></dd></div>
+<div><dt><span data-l="en">Duration</span><span data-l="fr">Durée</span></dt><dd><span data-l="en">1 hour</span><span data-l="fr">1 h</span></dd></div>
+<div><dt><span data-l="en">Sites</span><span data-l="fr">Sites</span></dt><dd><span class="dots"><span class="dot ln" aria-hidden="true"></span><span class="dot cs" aria-hidden="true"></span></span> <span data-l="en">Launchers, Crewed Spaceflight</span><span data-l="fr">Lanceurs, Vols habités</span></dd></div>
+<div><dt><span data-l="en">You need</span><span data-l="fr">Matériel</span></dt><dd><span data-l="en">one computer or tablet per pair; the printed sheet</span><span data-l="fr">un ordinateur ou une tablette par binôme ; la fiche imprimée</span></dd></div>
+</dl>
+<p class="no-print"><button type="button" class="print-btn" id="b-print"><span data-l="en">Print the sheet (A4)</span><span data-l="fr">Imprimer la fiche (A4)</span></button> <span class="note"><span data-l="en">Answers are printed only if the “Answers for the teacher” block is open.</span><span data-l="fr">Les réponses ne sont imprimées que si le bloc « Réponses pour l’enseignant » est ouvert.</span></span></p>
+<div class="cols"><section aria-labelledby="h-steps">
+<h2 id="h-steps"><span data-l="en">Path through the sites</span><span data-l="fr">Parcours dans les sites</span></h2><ol class="steps">
+<li><span class="site"><span data-l="en">Launchers</span><span data-l="fr">Lanceurs</span></span><br><a href="https://rolgim.github.io/Launchers/#en-comparer" data-href="https://rolgim.github.io/Launchers/#{l}-comparer"><span data-l="en">Compare</span><span data-l="fr">Comparer</span></a><span data-l="fr"> : tous les lanceurs côte à côte à la même échelle, avec une silhouette humaine, et leurs capacités.</span><span data-l="en">: all the launchers side by side at the same scale, with a human figure, and their capacities.</span></li>
+<li><span class="site"><span data-l="en">Launchers</span><span data-l="fr">Lanceurs</span></span><br><a href="https://rolgim.github.io/Launchers/#en-saturnv" data-href="https://rolgim.github.io/Launchers/#{l}-saturnv"><span data-l="en">Saturn V</span><span data-l="fr">Saturn V</span></a><span data-l="fr"> : 111 m de haut, 2 965 t au décollage ; 140 t en orbite basse (185 km) ou 43,5 t vers la Lune.</span><span data-l="en">: 111 m tall, 2,965 t at lift-off; 140 t to low orbit (185 km) or 43.5 t towards the Moon.</span></li>
+<li><span class="site"><span data-l="en">Launchers</span><span data-l="fr">Lanceurs</span></span><br><a href="https://rolgim.github.io/Launchers/#en-ariane6" data-href="https://rolgim.github.io/Launchers/#{l}-ariane6"><span data-l="en">Ariane 6</span><span data-l="fr">Ariane 6</span></a><span data-l="fr"> : Ariane 64 : 62 m, 860 t au décollage, 21,6 t en orbite basse ; un étage supérieur qui peut se rallumer.</span><span data-l="en">: Ariane 64: 62 m, 860 t at lift-off, 21.6 t to low orbit; an upper stage that can relight.</span></li>
+<li><span class="site"><span data-l="en">Launchers</span><span data-l="fr">Lanceurs</span></span><br><a href="https://rolgim.github.io/Launchers/#en-falcon9" data-href="https://rolgim.github.io/Launchers/#{l}-falcon9"><span data-l="en">Falcon 9</span><span data-l="fr">Falcon 9</span></a><span data-l="fr"> : son premier étage revient se poser et revole : le premier lanceur orbital réutilisé couramment.</span><span data-l="en">: its first stage comes back, lands and flies again: the first orbital launcher reused routinely.</span></li>
+<li><span class="site"><span data-l="en">Crewed Spaceflight</span><span data-l="fr">Vols habités</span></span><br><a href="https://rolgim.github.io/CrewedSpaceflight/#en-vostok" data-href="https://rolgim.github.io/CrewedSpaceflight/#{l}-vostok"><span data-l="en">Vostok</span><span data-l="fr">Vostok</span></a><span data-l="fr"> : le 12 avril 1961, Youri Gagarine y fait le premier vol dans l’espace : un tour de la Terre.</span><span data-l="en">: on 12 April 1961, Yuri Gagarin makes the first flight into space in it: one orbit of the Earth.</span></li>
+<li><span class="site"><span data-l="en">Crewed Spaceflight</span><span data-l="fr">Vols habités</span></span><br><a href="https://rolgim.github.io/CrewedSpaceflight/#en-apollo11" data-href="https://rolgim.github.io/CrewedSpaceflight/#{l}-apollo11"><span data-l="en">Apollo 11</span><span data-l="fr">Apollo 11</span></a><span data-l="fr"> : le vol étape par étape, du décollage le 16 juillet 1969 à l’amerrissage le 24 juillet.</span><span data-l="en">: the flight step by step, from lift-off on 16 July 1969 to splashdown on 24 July.</span></li>
+<li><span class="site"><span data-l="en">Crewed Spaceflight</span><span data-l="fr">Vols habités</span></span><br><a href="https://rolgim.github.io/CrewedSpaceflight/#en-iss" data-href="https://rolgim.github.io/CrewedSpaceflight/#{l}-iss"><span data-l="en">International Space Station</span><span data-l="fr">Station spatiale internationale</span></a><span data-l="fr"> : assemblée module par module depuis 1998 (curseur des années), occupée depuis le 2 novembre 2000.</span><span data-l="en">: assembled module by module since 1998 (year slider), inhabited since 2 November 2000.</span></li>
+</ol></section><aside>
+<div class="box"><h2><span data-l="en">Curriculum links</span><span data-l="fr">Programmes visés</span></h2><ul>
+<li><span data-l="en">Lower secondary physics: “Motion and interactions”, “Energy and its conversions”</span><span data-l="fr">Cycle 4, physique-chimie : « Mouvement et interactions », « L’énergie et ses conversions »</span> (<a href="https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4"><span data-l="en">text</span><span data-l="fr">texte</span></a>)</li>
+<li><span data-l="en">Year 10 physics: “Motion and interactions” (inertia, forces)</span><span data-l="fr">Seconde, physique-chimie : « Mouvement et interactions » (principe d’inertie, forces)</span> (<a href="https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/98/9/spe634_annexe_1062989.pdf"><span data-l="en">text</span><span data-l="fr">texte</span></a>)</li>
+</ul></div>
+<div class="box" style="margin-top:16px"><h2><span data-l="en">Vocabulary</span><span data-l="fr">Vocabulaire</span></h2><dl>
+<dt><dfn><span data-l="en">Stage</span><span data-l="fr">Étage</span></dfn></dt><dd style="margin:0 0 8px"><span data-l="en">a section of a rocket with its own tanks and engines, dropped once empty.</span><span data-l="fr">partie d’une fusée avec ses réservoirs et ses moteurs, larguée une fois vide.</span></dd>
+<dt><dfn><span data-l="en">Low Earth orbit</span><span data-l="fr">Orbite basse</span></dfn></dt><dd style="margin:0 0 8px"><span data-l="en">an orbit a few hundred kilometres up, like those of the ISS or Hubble.</span><span data-l="fr">orbite à quelques centaines de kilomètres d’altitude, comme celle de l’ISS ou de Hubble.</span></dd>
+<dt><dfn><span data-l="en">Payload</span><span data-l="fr">Charge utile</span></dfn></dt><dd style="margin:0 0 8px"><span data-l="en">what the rocket carries: a satellite, a probe or a crewed spacecraft.</span><span data-l="fr">ce que la fusée emporte : satellite, sonde ou vaisseau habité.</span></dd>
+</dl></div></aside></div>
+<section aria-labelledby="h-q"><h2 id="h-q"><span data-l="en">Questions</span><span data-l="fr">Questions</span></h2><ol class="qa">
+<li><p class="q"><span data-l="en">Saturn V weighed 2,965 t at lift-off and could put 140 t in low orbit. What share of its mass reached orbit? Same calculation for Ariane 64 (860 t, 21.6 t).</span><span data-l="fr">Saturn V pesait 2 965 t au décollage et pouvait placer 140 t en orbite basse. Quelle part de sa masse arrivait en orbite ? Même calcul pour Ariane 64 (860 t, 21,6 t).</span></p></li>
+<li><p class="q"><span data-l="en">Why are rockets built in several stages?</span><span data-l="fr">Pourquoi les fusées sont-elles faites de plusieurs étages ?</span></p></li>
+<li><p class="q"><span data-l="en">Hubble moves at about 7.6 km/s. Convert this speed into km/h.</span><span data-l="fr">Hubble tourne à environ 7,6 km/s. Convertissez cette vitesse en km/h.</span></p></li>
+<li><p class="q"><span data-l="en">Apollo 11 lifted off on 16 July 1969 at 13:32 UT and landed on the Moon on 20 July at 20:17:40 UT. How long did the journey take?</span><span data-l="fr">Apollo 11 a décollé le 16 juillet 1969 à 13 h 32 TU et s’est posé sur la Lune le 20 juillet à 20 h 17 min 40 s TU. Combien de temps a duré le voyage ?</span></p></li>
+<li><p class="q"><span data-l="en">On the ISS, astronauts float. Is there no gravity there? Explain with the principle of inertia.</span><span data-l="fr">Dans l’ISS, les astronautes flottent. La pesanteur y est-elle nulle ? Expliquez avec le principe d’inertie.</span></p></li>
+</ol></section>
+<section aria-labelledby="h-src"><h2 id="h-src"><span data-l="en">Sources</span><span data-l="fr">Sources</span></h2><ul class="sources">
+<li><span data-l="en">Figures and dates from the sites: every value is sourced on the spacecraft’s fact sheet (source numbers next to each row).</span><span data-l="fr">Chiffres et dates des sites : chaque valeur est sourcée sur la fiche de l’engin (numéros de source à côté de chaque ligne).</span></li>
+<li><span data-l="en">Éduscol, “Enseigner au cycle 4” (2020 curricula in force)</span><span data-l="fr">Éduscol, « Enseigner au cycle 4 » (programmes de 2020 en vigueur)</span> : <a href="https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4">eduscol.education.gouv.fr</a></li>
+<li><span data-l="en">French upper-secondary physics-chemistry curriculum, year 10 (“seconde”), official bulletin of 22 January 2019</span><span data-l="fr">Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019)</span> : <a href="https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/98/9/spe634_annexe_1062989.pdf">cache.media.education.gouv.fr</a></li>
+</ul></section>
+<details class="answers"><summary><h2 style="display:inline"><span data-l="en">Answers for the teacher</span><span data-l="fr">Réponses pour l’enseignant</span></h2></summary><p class="answers-note note"><span data-l="en">Getting to space: answers</span><span data-l="fr">Aller dans l’espace : réponses</span></p><ol class="qa">
+<li><p class="q"><span data-l="en">Saturn V weighed 2,965 t at lift-off and could put 140 t in low orbit. What share of its mass reached orbit? Same calculation for Ariane 64 (860 t, 21.6 t).</span><span data-l="fr">Saturn V pesait 2 965 t au décollage et pouvait placer 140 t en orbite basse. Quelle part de sa masse arrivait en orbite ? Même calcul pour Ariane 64 (860 t, 21,6 t).</span></p><p class="a"><span data-l="en">Saturn V: 140 / 2,965 ≈ 4.7%. Ariane 64: 21.6 / 860 ≈ 2.5%. Most of a rocket’s mass is propellant, burnt in the first few minutes.</span><span data-l="fr">Saturn V : 140 / 2 965 ≈ 4,7 %. Ariane 64 : 21,6 / 860 ≈ 2,5 %. L’essentiel de la masse d’une fusée est fait d’ergols, brûlés pendant les premières minutes.</span></p></li>
+<li><p class="q"><span data-l="en">Why are rockets built in several stages?</span><span data-l="fr">Pourquoi les fusées sont-elles faites de plusieurs étages ?</span></p><p class="a"><span data-l="en">An empty stage is dead weight that would have to keep being accelerated. Dropping it lightens what is left to push, so the rocket can reach orbital speed with less propellant.</span><span data-l="fr">Un étage vide est une masse inutile qu’il faudrait continuer d’accélérer. En le larguant, la fusée allège ce qu’il reste à pousser et peut atteindre la vitesse orbitale avec moins d’ergols.</span></p></li>
+<li><p class="q"><span data-l="en">Hubble moves at about 7.6 km/s. Convert this speed into km/h.</span><span data-l="fr">Hubble tourne à environ 7,6 km/s. Convertissez cette vitesse en km/h.</span></p><p class="a"><span data-l="en">7.6 × 3,600 ≈ 27,000 km/h. This is the speed a launcher must give its payload for it to stay in low orbit.</span><span data-l="fr">7,6 × 3 600 ≈ 27 000 km/h. C’est la vitesse qu’un lanceur doit donner à sa charge pour qu’elle reste en orbite basse.</span></p></li>
+<li><p class="q"><span data-l="en">Apollo 11 lifted off on 16 July 1969 at 13:32 UT and landed on the Moon on 20 July at 20:17:40 UT. How long did the journey take?</span><span data-l="fr">Apollo 11 a décollé le 16 juillet 1969 à 13 h 32 TU et s’est posé sur la Lune le 20 juillet à 20 h 17 min 40 s TU. Combien de temps a duré le voyage ?</span></p><p class="a"><span data-l="en">4 days 6 h 45 min 40 s, a little over four days.</span><span data-l="fr">4 jours 6 h 45 min 40 s, soit un peu plus de quatre jours.</span></p></li>
+<li><p class="q"><span data-l="en">On the ISS, astronauts float. Is there no gravity there? Explain with the principle of inertia.</span><span data-l="fr">Dans l’ISS, les astronautes flottent. La pesanteur y est-elle nulle ? Expliquez avec le principe d’inertie.</span></p><p class="a"><span data-l="en">No: at 400 km, the Earth still pulls hard on the station and its crew. Without that pull they would go in a straight line (inertia); it bends their path around the Earth. Station and astronauts fall together, at the same speed: nothing presses them against the floor, hence the feeling of weightlessness.</span><span data-l="fr">Non : à 400 km, la Terre attire encore fortement la station et ses occupants. Sans cette attraction, ils iraient en ligne droite (principe d’inertie) ; elle courbe leur trajectoire autour de la Terre. Station et astronautes tombent ensemble, à la même vitesse : rien ne les presse contre le plancher, d’où l’impression d’apesanteur.</span></p></li>
+</ol></details>
+</main>
+<footer>
+  <span data-l="en">A personal, non-commercial project.</span><span data-l="fr">Un projet personnel, non commercial.</span>
+  <a href="https://github.com/Rolgim/rolgim.github.io/tree/main/parcours"><span data-l="en">Source of these sheets</span><span data-l="fr">Code source des fiches</span></a>
+  <a href="https://github.com/Rolgim/rolgim.github.io/blob/main/CREDITS.md"><span data-l="en">Credits and licences</span><span data-l="fr">Crédits et licences</span></a>
+</footer>
+<script src="parcours.js"></script>
+</body>
+</html>

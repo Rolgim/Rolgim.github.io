@@ -1,11 +1,16 @@
 name: Site (GitHub Pages)
-# Publie la page d'accueil sur GitHub Pages, à la racine de https://rolgim.github.io/.
+# Publie la page d'accueil sur GitHub Pages, à la racine de https://rolgim.github.io/, avec le parcours pédagogique
+# (parcours/ : frise et fiches pour la classe) et la frise assemblée (data/timeline.json).
 # Réglage nécessaire une fois : Settings → Pages → Source : « GitHub Actions ».
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['index.html', 'favicon.svg', '.github/workflows/pages.yml']
+    paths: ['index.html', 'favicon.svg', 'parcours/**', 'data/**', '.github/workflows/pages.yml']
+  workflow_run:   # les commits du robot « Frise » ne déclenchent pas les autres workflows
+    workflows: ['Frise']
+    types: [completed]
+    branches: [main]
 permissions:
   contents: read
   pages: write
@@ -15,16 +20,20 @@ concurrency:
   cancel-in-progress: true
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.dep.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - name: Dossier du site
         run: |
-          mkdir -p _site
+          mkdir -p _site/data
           cp index.html favicon.svg .nojekyll _site/
+          cp -r parcours _site/
+          cp data/timeline.json _site/data/
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
       - id: dep

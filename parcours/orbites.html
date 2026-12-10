@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbits · Classroom sheet</title>
+<meta name="description" content="Compare satellite orbits: low, sun-synchronous, geostationary, around a Lagrange point. Link the altitude to the period and to what the satellite is for.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#14171A">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>
+(function(){
+  var d = document.documentElement, t, l;
+  try { t = localStorage.getItem('home-theme'); } catch(e){}
+  if (t === 'dark' || t === 'light') d.setAttribute('data-theme', t);
+  var m = /^#(en|fr)\b/.exec(location.hash || ''); l = m && m[1];
+  if (!l) try { l = localStorage.getItem('home-lang'); } catch(e){}
+  d.lang = (l === 'fr') ? 'fr' : 'en';
+})();
+</script>
+<link rel="stylesheet" href="parcours.css">
+</head>
+<body data-title-en="Orbits · Classroom sheet" data-title-fr="Les orbites · Fiche pour la classe"
+  data-desc-en="Compare satellite orbits: low, sun-synchronous, geostationary, around a Lagrange point. Link the altitude to the period and to what the satellite is for."
+  data-desc-fr="Comparer les orbites des satellites : basse, héliosynchrone, géostationnaire, autour d’un point de Lagrange. Relier l’altitude à la période et à l’usage du satellite.">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="fr">Aller au contenu</span></a>
+<header class="top">
+  <a class="mark" href="../" data-href="../#{l}">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#14171A"/><circle cx="20" cy="20" r="7" fill="#FFD21F"/><circle cx="44" cy="20" r="7" fill="#2F6FE4"/><circle cx="20" cy="44" r="7" fill="#2FA872"/><circle cx="44" cy="44" r="7" fill="#FF7A2F"/></svg>
+    <span><span data-l="en">Views from space</span><span data-l="fr">Regards depuis l’espace</span></span>
+  </a>
+  <nav class="crumbs" aria-label="Parcours">
+    <a href="frise.html" data-href="frise.html#{l}"><span data-l="en">Timeline</span><span data-l="fr">Frise</span></a>
+    <a href="./" data-href="./#{l}"><span data-l="en">Classroom sheets</span><span data-l="fr">Fiches pour la classe</span></a>
+  </nav>
+  <div class="tools">
+    <button type="button" id="b-lang" lang="fr" aria-label="Lire en français">FR</button>
+    <button type="button" id="b-theme" aria-label="Dark theme"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 1.5v10a5 5 0 0 1 0-10z" fill="currentColor"/></svg></button>
+  </div>
+</header>
+
+<main id="main" class="sheet" tabindex="-1">
+<p class="draft no-print" id="draft"><span data-l="en">Working version, not yet reviewed by a teacher. Comments are welcome (see “Source of these sheets” at the bottom of the page).</span><span data-l="fr">Version de travail, pas encore relue par un enseignant. Vos remarques sont les bienvenues (lien « Code source des fiches », en bas de page).</span></p>
+<div class="intro">
+<p class="kicker"><span data-l="en">Classroom sheet · 2 of 5</span><span data-l="fr">Fiche pour la classe · 2 sur 5</span></p>
+<h1><span data-l="en">Orbits</span><span data-l="fr">Les orbites</span></h1>
+<p class="lede" data-l="en">Compare satellite orbits: low, sun-synchronous, geostationary, around a Lagrange point. Link the altitude to the period and to what the satellite is for.</p><p class="lede" data-l="fr">Comparer les orbites des satellites : basse, héliosynchrone, géostationnaire, autour d’un point de Lagrange. Relier l’altitude à la période et à l’usage du satellite.</p>
+</div>
+<dl class="facts">
+<div><dt><span data-l="en">Level</span><span data-l="fr">Niveau</span></dt><dd><span data-l="en">ages 13 to 16</span><span data-l="fr">cycle 4, seconde</span></dd></div>
+<div><dt><span data-l="en">Duration</span><span data-l="fr">Durée</span></dt><dd><span data-l="en">1 hour</span><span data-l="fr">1 h</span></dd></div>
+<div><dt><span data-l="en">Sites</span><span data-l="fr">Sites</span></dt><dd><span class="dots"><span class="dot eo" aria-hidden="true"></span><span class="dot cs" aria-hidden="true"></span><span class="dot obs" aria-hidden="true"></span></span> <span data-l="en">Earth Observers, Crewed Spaceflight, Observatories in orbit</span><span data-l="fr">Observateurs de la Terre, Vols habités, Observatoires en orbite</span></dd></div>
+<div><dt><span data-l="en">You need</span><span data-l="fr">Matériel</span></dt><dd><span data-l="en">one computer or tablet per pair; the printed sheet</span><span data-l="fr">un ordinateur ou une tablette par binôme ; la fiche imprimée</span></dd></div>
+</dl>
+<p class="no-print"><button type="button" class="print-btn" id="b-print"><span data-l="en">Print the sheet (A4)</span><span data-l="fr">Imprimer la fiche (A4)</span></button> <span class="note"><span data-l="en">Answers are printed only if the “Answers for the teacher” block is open.</span><span data-l="fr">Les réponses ne sont imprimées que si le bloc « Réponses pour l’enseignant » est ouvert.</span></span></p>
+<div class="cols"><section aria-labelledby="h-steps">
+<h2 id="h-steps"><span data-l="en">Path through the sites</span><span data-l="fr">Parcours dans les sites</span></h2><ol class="steps">
+<li><span class="site"><span data-l="en">Earth Observers</span><span data-l="fr">Observateurs de la Terre</span></span><br><a href="https://rolgim.github.io/EarthObservers/#en-comparer-orbites" data-href="https://rolgim.github.io/EarthObservers/#{l}-comparer-orbites"><span data-l="en">Compare the orbits</span><span data-l="fr">Comparer les orbites</span></a><span data-l="fr"> : altitude, inclinaison, période et revisite de tous les satellites d’observation de la Terre.</span><span data-l="en">: altitude, inclination, period and revisit time of all the Earth observation satellites.</span></li>
+<li><span class="site"><span data-l="en">Earth Observers</span><span data-l="fr">Observateurs de la Terre</span></span><br><a href="https://rolgim.github.io/EarthObservers/#en-landsat9" data-href="https://rolgim.github.io/EarthObservers/#{l}-landsat9"><span data-l="en">Landsat 9</span><span data-l="fr">Landsat 9</span></a><span data-l="fr"> : orbite quasi polaire et héliosynchrone à 705 km : 99 minutes par tour, environ 14,5 tours par jour ; il passe à l’équateur vers 10 h 12, heure locale.</span><span data-l="en">: near-polar, sun-synchronous orbit at 705 km: 99 minutes per orbit, about 14.5 orbits a day; it crosses the equator at about 10:12 local time.</span></li>
+<li><span class="site"><span data-l="en">Earth Observers</span><span data-l="fr">Observateurs de la Terre</span></span><br><a href="https://rolgim.github.io/EarthObservers/#en-goes" data-href="https://rolgim.github.io/EarthObservers/#{l}-goes"><span data-l="en">GOES-East</span><span data-l="fr">GOES-East</span></a><span data-l="fr"> : orbite géostationnaire, à environ 35 786 km d’altitude, au-dessus de 75,2° ouest.</span><span data-l="en">: geostationary orbit, about 35,786 km up, above 75.2° west.</span></li>
+<li><span class="site"><span data-l="en">Crewed Spaceflight</span><span data-l="fr">Vols habités</span></span><br><a href="https://rolgim.github.io/CrewedSpaceflight/#en-iss" data-href="https://rolgim.github.io/CrewedSpaceflight/#{l}-iss"><span data-l="en">International Space Station</span><span data-l="fr">Station spatiale internationale</span></a><span data-l="fr"> : orbite à 413–422 km, inclinée de 51,64° ; le site calcule sa position du jour.</span><span data-l="en">: orbit at 413–422 km, inclined at 51.64°; the site computes where it is today.</span></li>
+<li><span class="site"><span data-l="en">Observatories in orbit</span><span data-l="fr">Observatoires en orbite</span></span><br><a href="https://rolgim.github.io/Observatories/#en-hubble" data-href="https://rolgim.github.io/Observatories/#{l}-hubble"><span data-l="en">Hubble</span><span data-l="fr">Hubble</span></a><span data-l="fr"> : orbite basse : 95 minutes environ, à environ 7,6 km/s ; le frottement sur la haute atmosphère abaisse lentement son orbite.</span><span data-l="en">: low orbit: about 95 minutes, at about 7.6 km/s; drag from the upper atmosphere slowly lowers its orbit.</span></li>
+<li><span class="site"><span data-l="en">Observatories in orbit</span><span data-l="fr">Observatoires en orbite</span></span><br><a href="https://rolgim.github.io/Observatories/#en-jwst" data-href="https://rolgim.github.io/Observatories/#{l}-jwst"><span data-l="en">James Webb</span><span data-l="fr">James Webb</span></a><span data-l="fr"> : autour du point de Lagrange L2, à 1,5 million de km de la Terre ; un tour en six mois environ.</span><span data-l="en">: around the Lagrange point L2, 1.5 million km from Earth; one loop in about six months.</span></li>
+</ol></section><aside>
+<div class="box"><h2><span data-l="en">Curriculum links</span><span data-l="fr">Programmes visés</span></h2><ul>
+<li><span data-l="en">Lower secondary physics: “Motion and interactions” (gravitation, motion)</span><span data-l="fr">Cycle 4, physique-chimie : « Mouvement et interactions » (gravitation, mouvements)</span> (<a href="https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4"><span data-l="en">text</span><span data-l="fr">texte</span></a>)</li>
+<li><span data-l="en">Year 10 physics: “Motion and interactions” (describing motion, gravitational interaction, inertia)</span><span data-l="fr">Seconde, physique-chimie : « Mouvement et interactions » (décrire un mouvement, interaction gravitationnelle, principe d’inertie)</span> (<a href="https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/98/9/spe634_annexe_1062989.pdf"><span data-l="en">text</span><span data-l="fr">texte</span></a>)</li>
+<li><span data-l="en">Year 11 science: 3.3 The Earth in the Universe</span><span data-l="fr">Première, enseignement scientifique : 3.3 La Terre dans l’Univers</span> (<a href="https://www.snes.edu/wp-content/uploads/ens_sci_com_annexe_1eg_bo.pdf"><span data-l="en">text</span><span data-l="fr">texte</span></a>)</li>
+</ul></div>
+<div class="box" style="margin-top:16px"><h2><span data-l="en">Vocabulary</span><span data-l="fr">Vocabulaire</span></h2><dl>
+<dt><dfn><span data-l="en">Period</span><span data-l="fr">Période</span></dfn></dt><dd style="margin:0 0 8px"><span data-l="en">the time taken for one full orbit.</span><span data-l="fr">durée d’un tour complet sur l’orbite.</span></dd>
+<dt><dfn><span data-l="en">Sun-synchronous</span><span data-l="fr">Héliosynchrone</span></dfn></dt><dd style="margin:0 0 8px"><span data-l="en">an orbit whose plane follows the Sun: the satellite passes over a place always at the same local time.</span><span data-l="fr">orbite dont le plan suit le Soleil : le satellite passe au-dessus d’un lieu toujours à la même heure locale.</span></dd>
+<dt><dfn><span data-l="en">Geostationary</span><span data-l="fr">Géostationnaire</span></dfn></dt><dd style="margin:0 0 8px"><span data-l="en">an orbit above the equator, completed in one day in the direction the Earth turns: the satellite seems fixed in the sky.</span><span data-l="fr">orbite au-dessus de l’équateur, parcourue en un jour dans le sens de rotation de la Terre : le satellite paraît immobile dans le ciel.</span></dd>
+<dt><dfn><span data-l="en">Lagrange point L2</span><span data-l="fr">Point de Lagrange L2</span></dfn></dt><dd style="margin:0 0 8px"><span data-l="en">a point 1.5 million km from Earth, on the side away from the Sun, where a spacecraft stays lined up with the Earth and the Sun.</span><span data-l="fr">point situé à 1,5 million de km de la Terre, à l’opposé du Soleil, où un engin reste aligné avec la Terre et le Soleil.</span></dd>
+</dl></div></aside></div>
+<section aria-labelledby="h-q"><h2 id="h-q"><span data-l="en">Questions</span><span data-l="fr">Questions</span></h2><ol class="qa">
+<li><p class="q"><span data-l="en">Landsat 9 takes 99 minutes per orbit. How many orbits does it make each day?</span><span data-l="fr">Landsat 9 fait un tour en 99 minutes. Combien de tours fait-il par jour ?</span></p></li>
+<li><p class="q"><span data-l="en">Rank the ISS, Landsat 9, GOES-East and Webb from nearest to farthest. How many times higher is GOES-East than the ISS?</span><span data-l="fr">Rangez l’ISS, Landsat 9, GOES-East et Webb du plus proche au plus lointain. Combien de fois GOES-East est-il plus haut que l’ISS ?</span></p></li>
+<li><p class="q"><span data-l="en">Why does a geostationary satellite such as GOES-East seem to hover over the same point?</span><span data-l="fr">Pourquoi un satellite géostationnaire comme GOES-East paraît-il immobile au-dessus du même point ?</span></p></li>
+<li><p class="q"><span data-l="en">Landsat 9 crosses the equator at about 10:12 local time on every pass. Why does that help when comparing images taken years apart?</span><span data-l="fr">Landsat 9 passe à l’équateur vers 10 h 12, heure locale, à chaque passage. Pourquoi est-ce utile pour comparer des images prises à des années d’écart ?</span></p></li>
+<li><p class="q"><span data-l="en">Hubble’s orbit is slowly getting lower. Why? What did the Space Shuttles do on each visit?</span><span data-l="fr">L’orbite de Hubble s’abaisse lentement. Pourquoi ? Que faisaient les navettes spatiales à chaque visite ?</span></p></li>
+</ol></section>
+<section aria-labelledby="h-src"><h2 id="h-src"><span data-l="en">Sources</span><span data-l="fr">Sources</span></h2><ul class="sources">
+<li><span data-l="en">Figures and dates from the sites: every value is sourced on the spacecraft’s fact sheet (source numbers next to each row).</span><span data-l="fr">Chiffres et dates des sites : chaque valeur est sourcée sur la fiche de l’engin (numéros de source à côté de chaque ligne).</span></li>
+<li><span data-l="en">Éduscol, “Enseigner au cycle 4” (2020 curricula in force)</span><span data-l="fr">Éduscol, « Enseigner au cycle 4 » (programmes de 2020 en vigueur)</span> : <a href="https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4">eduscol.education.gouv.fr</a></li>
+<li><span data-l="en">French upper-secondary physics-chemistry curriculum, year 10 (“seconde”), official bulletin of 22 January 2019</span><span data-l="fr">Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019)</span> : <a href="https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/98/9/spe634_annexe_1062989.pdf">cache.media.education.gouv.fr</a></li>
+<li><span data-l="en">French “enseignement scientifique” curriculum, year 11 (“première”), annex of the official bulletin (copy published by SNES)</span><span data-l="fr">Programme d’enseignement scientifique de première générale (annexe du BO, copie publiée par le SNES)</span> : <a href="https://www.snes.edu/wp-content/uploads/ens_sci_com_annexe_1eg_bo.pdf">www.snes.edu</a></li>
+</ul></section>
+<details class="answers"><summary><h2 style="display:inline"><span data-l="en">Answers for the teacher</span><span data-l="fr">Réponses pour l’enseignant</span></h2></summary><p class="answers-note note"><span data-l="en">Orbits: answers</span><span data-l="fr">Les orbites : réponses</span></p><ol class="qa">
+<li><p class="q"><span data-l="en">Landsat 9 takes 99 minutes per orbit. How many orbits does it make each day?</span><span data-l="fr">Landsat 9 fait un tour en 99 minutes. Combien de tours fait-il par jour ?</span></p><p class="a"><span data-l="en">24 × 60 / 99 ≈ 14.5 orbits a day, the value on its fact sheet.</span><span data-l="fr">24 × 60 / 99 ≈ 14,5 tours par jour, la valeur donnée par sa fiche.</span></p></li>
+<li><p class="q"><span data-l="en">Rank the ISS, Landsat 9, GOES-East and Webb from nearest to farthest. How many times higher is GOES-East than the ISS?</span><span data-l="fr">Rangez l’ISS, Landsat 9, GOES-East et Webb du plus proche au plus lointain. Combien de fois GOES-East est-il plus haut que l’ISS ?</span></p><p class="a"><span data-l="en">ISS (≈ 420 km), Landsat 9 (705 km), GOES-East (≈ 35,786 km), Webb (≈ 1.5 million km). 35,786 / 420 ≈ 85 times.</span><span data-l="fr">ISS (≈ 420 km), Landsat 9 (705 km), GOES-East (≈ 35 786 km), Webb (≈ 1,5 million de km). 35 786 / 420 ≈ 85 fois.</span></p></li>
+<li><p class="q"><span data-l="en">Why does a geostationary satellite such as GOES-East seem to hover over the same point?</span><span data-l="fr">Pourquoi un satellite géostationnaire comme GOES-East paraît-il immobile au-dessus du même point ?</span></p><p class="a"><span data-l="en">It circles above the equator, in the same direction as the Earth and in one day: it keeps pace with the Earth’s rotation. It is used to watch the same half of the globe without a break (weather).</span><span data-l="fr">Il tourne au-dessus de l’équateur, dans le même sens que la Terre et en un jour : il suit la rotation de la Terre. On l’utilise pour surveiller sans interruption la même moitié du globe (météo).</span></p></li>
+<li><p class="q"><span data-l="en">Landsat 9 crosses the equator at about 10:12 local time on every pass. Why does that help when comparing images taken years apart?</span><span data-l="fr">Landsat 9 passe à l’équateur vers 10 h 12, heure locale, à chaque passage. Pourquoi est-ce utile pour comparer des images prises à des années d’écart ?</span></p><p class="a"><span data-l="en">The lighting (Sun height, shadows) is the same from one image to the next: visible differences come from the ground (forest, ice, city), not from the time of day.</span><span data-l="fr">L’éclairage (hauteur du Soleil, ombres) est le même d’une image à l’autre : les différences visibles viennent du terrain (forêt, glace, ville), pas de l’heure.</span></p></li>
+<li><p class="q"><span data-l="en">Hubble’s orbit is slowly getting lower. Why? What did the Space Shuttles do on each visit?</span><span data-l="fr">L’orbite de Hubble s’abaisse lentement. Pourquoi ? Que faisaient les navettes spatiales à chaque visite ?</span></p><p class="a"><span data-l="en">At 480 km there is still a little air: drag slows the telescope, which sinks. The Shuttles raised its orbit. Swift, lower down, re-entered the atmosphere on 4 November 2026 (Swift’s fact sheet).</span><span data-l="fr">À 480 km il reste un peu d’air : le frottement freine le télescope, qui descend. Les navettes relevaient son orbite. Swift, plus bas, est rentré dans l’atmosphère le 4 novembre 2026 (fiche de Swift).</span></p></li>
+</ol></details>
+</main>
+<footer>
+  <span data-l="en">A personal, non-commercial project.</span><span data-l="fr">Un projet personnel, non commercial.</span>
+  <a href="https://github.com/Rolgim/rolgim.github.io/tree/main/parcours"><span data-l="en">Source of these sheets</span><span data-l="fr">Code source des fiches</span></a>
+  <a href="https://github.com/Rolgim/rolgim.github.io/blob/main/CREDITS.md"><span data-l="en">Credits and licences</span><span data-l="fr">Crédits et licences</span></a>
+</footer>
+<script src="parcours.js"></script>
+</body>
+</html>
