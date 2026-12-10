@@ -1,0 +1,4109 @@
+{
+ "version": 1,
+ "epoch": {
+  "date": "1957-10-04",
+  "name": {
+   "fr": "Spoutnik 1, premier satellite artificiel",
+   "en": "Sputnik 1, the first artificial satellite"
+  },
+  "src": {
+   "t": "Sputnik 1 (1957-001B)",
+   "p": "NASA NSSDCA",
+   "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1957-001B"
+  }
+ },
+ "sites": [
+  {
+   "site": "Observatories",
+   "key": "obs",
+   "title": {
+    "fr": "Observatoires en orbite",
+    "en": "Observatories in orbit"
+   },
+   "kind": {
+    "fr": "observatoires spatiaux",
+    "en": "space observatories"
+   },
+   "url": "https://rolgim.github.io/Observatories/",
+   "mark": "#FFD21F",
+   "count": 18
+  },
+  {
+   "site": "SolarExplorers",
+   "key": "sse",
+   "title": {
+    "fr": "Explorateurs du Système solaire",
+    "en": "Solar System Explorers"
+   },
+   "kind": {
+    "fr": "sondes planétaires",
+    "en": "planetary probes"
+   },
+   "url": "https://rolgim.github.io/SolarExplorers/",
+   "mark": "#2F6FE4",
+   "count": 17
+  },
+  {
+   "site": "EarthObservers",
+   "key": "eo",
+   "title": {
+    "fr": "Observateurs de la Terre",
+    "en": "Earth Observers"
+   },
+   "kind": {
+    "fr": "satellites d'observation de la Terre",
+    "en": "Earth observation satellites"
+   },
+   "url": "https://rolgim.github.io/EarthObservers/",
+   "mark": "#127A46",
+   "count": 20
+  },
+  {
+   "site": "Launchers",
+   "key": "ln",
+   "title": {
+    "fr": "Lanceurs",
+    "en": "Launchers"
+   },
+   "kind": {
+    "fr": "lanceurs",
+    "en": "launchers"
+   },
+   "url": "https://rolgim.github.io/Launchers/",
+   "mark": "#C2410C",
+   "count": 18
+  },
+  {
+   "site": "CrewedSpaceflight",
+   "key": "cs",
+   "title": {
+    "fr": "Vols habités",
+    "en": "Crewed Spaceflight"
+   },
+   "kind": {
+    "fr": "véhicules habités",
+    "en": "crewed spacecraft"
+   },
+   "url": "https://rolgim.github.io/CrewedSpaceflight/",
+   "mark": "#6D28D9",
+   "count": 12
+  }
+ ],
+ "targets": {
+  "sun": {
+   "fr": "Soleil",
+   "en": "Sun"
+  },
+  "mercury": {
+   "fr": "Mercure",
+   "en": "Mercury"
+  },
+  "venus": {
+   "fr": "Vénus",
+   "en": "Venus"
+  },
+  "earth": {
+   "fr": "Terre",
+   "en": "Earth"
+  },
+  "moon": {
+   "fr": "Lune",
+   "en": "Moon"
+  },
+  "mars": {
+   "fr": "Mars",
+   "en": "Mars"
+  },
+  "jupiter": {
+   "fr": "Jupiter",
+   "en": "Jupiter"
+  },
+  "saturn": {
+   "fr": "Saturne",
+   "en": "Saturn"
+  },
+  "titan": {
+   "fr": "Titan",
+   "en": "Titan"
+  },
+  "universe": {
+   "fr": "Univers (astronomie)",
+   "en": "Universe (astronomy)"
+  },
+  "orbit": {
+   "fr": "Orbite terrestre (vols habités)",
+   "en": "Earth orbit (crewed flights)"
+  },
+  "space": {
+   "fr": "Accès à l'espace (lanceurs)",
+   "en": "Access to space (launchers)"
+  }
+ },
+ "agencies": {
+  "CNES": "CNES",
+  "CSA": {
+   "fr": "ASC (Canada)",
+   "en": "CSA (Canada)"
+  },
+  "ESA": "ESA",
+  "JAXA": "JAXA",
+  "NASA": "NASA",
+  "ASI": "ASI",
+  "ISRO": "ISRO",
+  "KARI": "KARI",
+  "russia": {
+   "fr": "URSS et Russie (Roscosmos)",
+   "en": "USSR and Russia (Roscosmos)"
+  },
+  "DLR": "DLR",
+  "EUMETSAT": "EUMETSAT",
+  "NOAA": "NOAA",
+  "USGS": "USGS",
+  "Arianespace": "Arianespace",
+  "Boeing": "Boeing",
+  "SpaceX": "SpaceX",
+  "ULA": "ULA",
+  "china": {
+   "fr": "Chine (CNSA, CMSA, CASC)",
+   "en": "China (CNSA, CMSA, CASC)"
+  },
+  "usaf": {
+   "fr": "US Air Force",
+   "en": "US Air Force"
+  }
+ },
+ "items": [
+  {
+   "site": "cs",
+   "id": "vostok",
+   "route": "vostok",
+   "name": "Vostok",
+   "short": "Vostok",
+   "start": "1961-04-12",
+   "end": "1963-06-16",
+   "status": "ended",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "russia"
+   ],
+   "agency": {
+    "fr": "OKB-1 (Sergueï Korolev), URSS",
+    "en": "OKB-1 (Sergei Korolev), USSR"
+   },
+   "src": {
+    "fr": {
+     "t": "Vostok (spacecraft)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vostok_(spacecraft)"
+    },
+    "en": {
+     "t": "Vostok (spacecraft)",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vostok_(spacecraft)"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Vostok (spacecraft)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vostok_(spacecraft)"
+    },
+    "en": {
+     "t": "Vostok (spacecraft)",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vostok_(spacecraft)"
+    }
+   },
+   "events": [
+    {
+     "date": "1963-06-16",
+     "label": "Vostok 6",
+     "src": {
+      "fr": {
+       "t": "Vostok (spacecraft)",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Vostok_(spacecraft)"
+      },
+      "en": {
+       "t": "Vostok (spacecraft)",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Vostok_(spacecraft)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "cs",
+   "id": "mercury",
+   "route": "mercury",
+   "name": "Mercury",
+   "short": "Mercury",
+   "start": "1961-05-05",
+   "end": "1963-05-15",
+   "status": "ended",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA ; construit par McDonnell",
+    "en": "NASA; built by McDonnell"
+   },
+   "src": {
+    "fr": {
+     "t": "Project Mercury",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+    },
+    "en": {
+     "t": "Project Mercury",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Project Mercury",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+    },
+    "en": {
+     "t": "Project Mercury",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+    }
+   },
+   "events": [
+    {
+     "date": "1961-07-21",
+     "label": "Liberty Bell 7",
+     "src": {
+      "fr": {
+       "t": "Project Mercury",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      },
+      "en": {
+       "t": "Project Mercury",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      }
+     }
+    },
+    {
+     "date": "1962-02-20",
+     "label": "Friendship 7",
+     "src": {
+      "fr": {
+       "t": "Project Mercury",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      },
+      "en": {
+       "t": "Project Mercury",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      }
+     }
+    },
+    {
+     "date": "1962-05-24",
+     "label": "Aurora 7",
+     "src": {
+      "fr": {
+       "t": "Project Mercury",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      },
+      "en": {
+       "t": "Project Mercury",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      }
+     }
+    },
+    {
+     "date": "1962-10-03",
+     "label": "Sigma 7",
+     "src": {
+      "fr": {
+       "t": "Project Mercury",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      },
+      "en": {
+       "t": "Project Mercury",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      }
+     }
+    },
+    {
+     "date": "1963-05-15",
+     "label": "Faith 7",
+     "src": {
+      "fr": {
+       "t": "Project Mercury",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      },
+      "en": {
+       "t": "Project Mercury",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Mercury"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "cs",
+   "id": "gemini",
+   "route": "gemini",
+   "name": "Gemini",
+   "short": "Gemini",
+   "start": "1965-03-23",
+   "end": "1966-11-11",
+   "status": "ended",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA ; construit par McDonnell",
+    "en": "NASA; built by McDonnell"
+   },
+   "src": {
+    "fr": {
+     "t": "Project Gemini",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+    },
+    "en": {
+     "t": "Project Gemini",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Project Gemini",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+    },
+    "en": {
+     "t": "Project Gemini",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+    }
+   },
+   "events": [
+    {
+     "date": "1965-06-03",
+     "label": "Gemini 4",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    },
+    {
+     "date": "1965-08-21",
+     "label": "Gemini 5",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    },
+    {
+     "date": "1965-12-04",
+     "label": "Gemini 7",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    },
+    {
+     "date": "1965-12-15",
+     "label": "Gemini 6A",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    },
+    {
+     "date": "1966-03-16",
+     "label": "Gemini 8",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    },
+    {
+     "date": "1966-06-03",
+     "label": "Gemini 9A",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    },
+    {
+     "date": "1966-07-18",
+     "label": "Gemini 10",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    },
+    {
+     "date": "1966-09-12",
+     "label": "Gemini 11",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    },
+    {
+     "date": "1966-11-11",
+     "label": "Gemini 12",
+     "src": {
+      "fr": {
+       "t": "Project Gemini",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      },
+      "en": {
+       "t": "Project Gemini",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Project_Gemini"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "cs",
+   "id": "soyuz",
+   "route": "soyuz",
+   "name": {
+    "fr": "Soyouz",
+    "en": "Soyuz"
+   },
+   "short": {
+    "fr": "Soyouz",
+    "en": "Soyuz"
+   },
+   "start": "1967-04-23",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "russia"
+   ],
+   "agency": {
+    "fr": "OKB-1 puis RKK Energia ; URSS puis Russie",
+    "en": "OKB-1 then RKK Energia; USSR then Russia"
+   },
+   "src": {
+    "fr": {
+     "t": "Soyuz (spacecraft)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Soyuz_(spacecraft)"
+    },
+    "en": {
+     "t": "Soyuz (spacecraft)",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Soyuz_(spacecraft)"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "ln",
+   "id": "saturnv",
+   "route": "saturnv",
+   "name": "Saturn V",
+   "short": "Saturn V",
+   "start": "1967-11-09",
+   "end": "1973-05-14",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "NASA",
+    "Boeing"
+   ],
+   "agency": {
+    "fr": "NASA ; étages construits par Boeing, North American et Douglas",
+    "en": "NASA; stages built by Boeing, North American and Douglas"
+   },
+   "src": {
+    "fr": {
+     "t": "Saturn V (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Saturn_V"
+    },
+    "en": {
+     "t": "Saturn V (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Saturn_V"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Saturn V (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Saturn_V"
+    },
+    "en": {
+     "t": "Saturn V (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Saturn_V"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "cs",
+   "id": "apollo",
+   "route": "apollo",
+   "name": "Apollo",
+   "short": "Apollo",
+   "start": "1968-10-11",
+   "end": "1975-07-15",
+   "status": "ended",
+   "targets": [
+    "moon",
+    "orbit"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA ; vaisseau North American, module lunaire Grumman",
+    "en": "NASA; spacecraft by North American, lunar module by Grumman"
+   },
+   "src": {
+    "fr": {
+     "t": "Apollo command and service module",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Apollo_command_and_service_module"
+    },
+    "en": {
+     "t": "Apollo command and service module",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Apollo_command_and_service_module"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Apollo command and service module",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Apollo_command_and_service_module"
+    },
+    "en": {
+     "t": "Apollo command and service module",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Apollo_command_and_service_module"
+    }
+   },
+   "events": [
+    {
+     "date": "1967-01-27",
+     "label": "Apollo 1",
+     "src": {
+      "fr": {
+       "t": "Apollo command and service module",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Apollo_command_and_service_module"
+      },
+      "en": {
+       "t": "Apollo command and service module",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Apollo_command_and_service_module"
+      }
+     }
+    },
+    {
+     "date": "1969-07-16",
+     "label": "Apollo 11",
+     "src": {
+      "fr": {
+       "t": "Apollo 11",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Apollo_11"
+      },
+      "en": {
+       "t": "Apollo 11",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Apollo_11"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "sse",
+   "id": "vo",
+   "route": "vo",
+   "name": {
+    "fr": "Viking 1 (orbiteur)",
+    "en": "Viking 1 (orbiter)"
+   },
+   "short": "Viking 1",
+   "start": "1975-08-20",
+   "end": "1980-08-17",
+   "status": "ended",
+   "targets": [
+    "mars"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": "NASA (Langley, JPL)",
+   "src": {
+    "t": "Viking 1 Orbiter (1975-075A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-075A"
+   },
+   "endSrc": {
+    "t": "Viking 1 Orbiter (1975-075A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-075A"
+   },
+   "events": [
+    {
+     "date": "1976-06-19",
+     "label": {
+      "fr": "Arrivée : Mars",
+      "en": "Arrival: Mars"
+     },
+     "src": {
+      "t": "Viking 1 Orbiter (1975-075A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-075A"
+     }
+    }
+   ]
+  },
+  {
+   "site": "cs",
+   "id": "shuttle",
+   "route": "shuttle",
+   "name": {
+    "fr": "Navette spatiale (orbiteur)",
+    "en": "Space Shuttle (orbiter)"
+   },
+   "short": {
+    "fr": "Navette",
+    "en": "Shuttle"
+   },
+   "start": "1981-04-12",
+   "end": "2011-07-08",
+   "status": "ended",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA ; orbiteurs construits par Rockwell",
+    "en": "NASA; orbiters built by Rockwell"
+   },
+   "src": {
+    "fr": {
+     "t": "Space Shuttle orbiter",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter"
+    },
+    "en": {
+     "t": "Space Shuttle orbiter",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Space Shuttle orbiter",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter"
+    },
+    "en": {
+     "t": "Space Shuttle orbiter",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter"
+    }
+   },
+   "events": [
+    {
+     "date": "1986-01-28",
+     "label": "STS-51-L (Challenger)",
+     "src": {
+      "fr": {
+       "t": "Space Shuttle orbiter",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter"
+      },
+      "en": {
+       "t": "Space Shuttle orbiter",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "shuttle",
+   "route": "shuttle",
+   "name": {
+    "fr": "Navette spatiale américaine",
+    "en": "Space Shuttle"
+   },
+   "short": {
+    "fr": "Navette",
+    "en": "Shuttle"
+   },
+   "start": "1981-04-12",
+   "end": "2011-07-21",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA ; orbiteur construit par Rockwell, réservoir par Martin Marietta, propulseurs par Thiokol",
+    "en": "NASA; orbiter built by Rockwell, tank by Martin Marietta, boosters by Thiokol"
+   },
+   "src": {
+    "fr": {
+     "t": "Space Shuttle (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle"
+    },
+    "en": {
+     "t": "Space Shuttle (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Space Shuttle (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle"
+    },
+    "en": {
+     "t": "Space Shuttle (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "cs",
+   "id": "mir",
+   "route": "mir",
+   "name": "Mir",
+   "short": "Mir",
+   "start": "1986-02-19",
+   "end": "2001-03-23",
+   "status": "ended",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "russia"
+   ],
+   "agency": {
+    "fr": "URSS puis Russie",
+    "en": "USSR then Russia"
+   },
+   "src": {
+    "fr": {
+     "t": "Mir",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Mir"
+    },
+    "en": {
+     "t": "Mir",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Mir"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Mir",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Mir"
+    },
+    "en": {
+     "t": "Mir",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Mir"
+    }
+   },
+   "events": [
+    {
+     "date": "1986-03-15",
+     "label": {
+      "fr": "Premier équipage, arrivé par Soyouz T-15 (date de l'amarrage)",
+      "en": "First crew, arrived by Soyuz T-15 (docking date)"
+     },
+     "src": {
+      "fr": {
+       "t": "Mir",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Mir"
+      },
+      "en": {
+       "t": "Mir",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Mir"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "delta2",
+   "route": "delta2",
+   "name": "Delta II",
+   "short": "Delta II",
+   "start": "1989-02-14",
+   "end": "2018-09-15",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "Boeing",
+    "ULA"
+   ],
+   "agency": {
+    "fr": "McDonnell Douglas, puis Boeing, puis United Launch Alliance",
+    "en": "McDonnell Douglas, then Boeing, then United Launch Alliance"
+   },
+   "src": {
+    "fr": {
+     "t": "Delta II (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Delta_II"
+    },
+    "en": {
+     "t": "Delta II (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Delta_II"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Delta II (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Delta_II"
+    },
+    "en": {
+     "t": "Delta II (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Delta_II"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "mgn",
+   "route": "mgn",
+   "name": "Magellan",
+   "short": "Magellan",
+   "start": "1989-05-04",
+   "end": "1994-10-12",
+   "status": "ended",
+   "targets": [
+    "venus"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": "NASA (JPL)",
+   "src": {
+    "t": "Magellan Mission to Venus",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/planetary/magellan.html"
+   },
+   "endSrc": {
+    "t": "Magellan Mission to Venus",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/planetary/magellan.html"
+   },
+   "events": [
+    {
+     "date": "1990-08-10",
+     "label": {
+      "fr": "Arrivée : Vénus",
+      "en": "Arrival: Venus"
+     },
+     "src": {
+      "t": "Magellan Mission to Venus",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/planetary/magellan.html"
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "titan4",
+   "route": "titan4",
+   "name": "Titan IV",
+   "short": "Titan IV",
+   "start": "1989-06-14",
+   "end": "2005-10-19",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "usaf"
+   ],
+   "agency": {
+    "fr": "US Air Force ; construit par Martin Marietta, puis Lockheed Martin",
+    "en": "US Air Force; built by Martin Marietta, then Lockheed Martin"
+   },
+   "src": {
+    "fr": {
+     "t": "Titan IV (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Titan_IV"
+    },
+    "en": {
+     "t": "Titan IV (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Titan_IV"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Titan IV (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Titan_IV"
+    },
+    "en": {
+     "t": "Titan IV (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Titan_IV"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "hubble",
+   "route": "hubble",
+   "name": "Hubble Space Telescope",
+   "short": "Hubble",
+   "start": "1990-04-24",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA"
+   ],
+   "agency": "NASA / ESA",
+   "src": {
+    "t": "Hubble Space Telescope, Facts",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/hubble/overview/"
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "cgro",
+   "route": "cgro",
+   "name": "Compton Gamma Ray Observatory",
+   "short": "Compton",
+   "start": "1991-04-05",
+   "end": "2000-06-04",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, avec des partenaires européens pour COMPTEL",
+    "en": "NASA, with European partners for COMPTEL"
+   },
+   "src": {
+    "t": "Mission and Spacecraft Library, GRO",
+    "p": "NASA JPL",
+    "u": "https://space.jpl.nasa.gov/msl/QuickLooks/groQL.html"
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Compton Gamma Ray Observatory",
+     "p": "Wikipédia (en anglais)",
+     "u": "https://en.wikipedia.org/wiki/Compton_Gamma_Ray_Observatory"
+    },
+    "en": {
+     "t": "Compton Gamma Ray Observatory (Wikipedia)",
+     "p": "Wikipédia (en anglais)",
+     "u": "https://en.wikipedia.org/wiki/Compton_Gamma_Ray_Observatory"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "ln",
+   "id": "pslv",
+   "route": "pslv",
+   "name": "PSLV",
+   "short": "PSLV",
+   "start": "1993-09-20",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ISRO"
+   ],
+   "agency": {
+    "fr": "ISRO (Organisation indienne de recherche spatiale)",
+    "en": "ISRO (Indian Space Research Organisation)"
+   },
+   "src": {
+    "fr": {
+     "t": "Polar Satellite Launch Vehicle (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle"
+    },
+    "en": {
+     "t": "Polar Satellite Launch Vehicle (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "clem",
+   "route": "clem",
+   "name": "Clementine",
+   "short": "Clementine",
+   "start": "1994-01-25",
+   "end": "1994-05-05",
+   "status": "ended",
+   "targets": [
+    "moon"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "BMDO (défense antimissile, États-Unis) et NASA ; sonde du Naval Research Laboratory",
+    "en": "BMDO (US missile defence) and NASA; spacecraft by the Naval Research Laboratory"
+   },
+   "src": {
+    "fr": {
+     "t": "Clementine Mission (texte du CD-ROM de la mission, octobre 1994)",
+     "p": "NASA NSSDCA",
+     "u": "https://nssdc.gsfc.nasa.gov/planetary/cleminfo.html"
+    },
+    "en": {
+     "t": "Clementine Mission (mission CD-ROM text, October 1994)",
+     "p": "NASA NSSDCA",
+     "u": "https://nssdc.gsfc.nasa.gov/planetary/cleminfo.html"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Clementine Mission (texte du CD-ROM de la mission, octobre 1994)",
+     "p": "NASA NSSDCA",
+     "u": "https://nssdc.gsfc.nasa.gov/planetary/cleminfo.html"
+    },
+    "en": {
+     "t": "Clementine Mission (mission CD-ROM text, October 1994)",
+     "p": "NASA NSSDCA",
+     "u": "https://nssdc.gsfc.nasa.gov/planetary/cleminfo.html"
+    }
+   },
+   "events": [
+    {
+     "date": "1994-02-19",
+     "label": {
+      "fr": "Arrivée : Lune",
+      "en": "Arrival: Moon"
+     },
+     "src": {
+      "fr": {
+       "t": "Clementine Mission (texte du CD-ROM de la mission, octobre 1994)",
+       "p": "NASA NSSDCA",
+       "u": "https://nssdc.gsfc.nasa.gov/planetary/cleminfo.html"
+      },
+      "en": {
+       "t": "Clementine Mission (mission CD-ROM text, October 1994)",
+       "p": "NASA NSSDCA",
+       "u": "https://nssdc.gsfc.nasa.gov/planetary/cleminfo.html"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "ariane5",
+   "route": "ariane5",
+   "name": "Ariane 5 ECA",
+   "short": "Ariane 5",
+   "start": "1996-06-04",
+   "end": "2023-07-05",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ESA",
+    "Arianespace"
+   ],
+   "agency": {
+    "fr": "ESA, ArianeGroup ; exploité par Arianespace",
+    "en": "ESA, ArianeGroup; operated by Arianespace"
+   },
+   "src": {
+    "t": "Ariane 5, the legend",
+    "p": "CNES, Centre spatial guyanais",
+    "u": "https://centrespatialguyanais.cnes.fr/en/ariane-5"
+   },
+   "endSrc": {
+    "t": "Ariane 5, the legend",
+    "p": "CNES, Centre spatial guyanais",
+    "u": "https://centrespatialguyanais.cnes.fr/en/ariane-5"
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "mgs",
+   "route": "mgs",
+   "name": "Mars Global Surveyor",
+   "short": "MGS",
+   "start": "1996-11-07",
+   "end": "2006-11-02",
+   "status": "ended",
+   "targets": [
+    "mars"
+   ],
+   "agencies": [
+    "NASA",
+    "CNES"
+   ],
+   "agency": {
+    "fr": "NASA (JPL), construite par Lockheed Martin ; relais radio fourni par le CNES",
+    "en": "NASA (JPL), built by Lockheed Martin; radio relay provided by CNES"
+   },
+   "src": {
+    "t": "Mars Global Surveyor (1996-062A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1996-062A"
+   },
+   "endSrc": {
+    "t": "Mars Global Surveyor (1996-062A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1996-062A"
+   },
+   "events": [
+    {
+     "date": "1997-09-12",
+     "label": {
+      "fr": "Arrivée : Mars",
+      "en": "Arrival: Mars"
+     },
+     "src": {
+      "t": "Mars Global Surveyor (1996-062A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1996-062A"
+     }
+    }
+   ]
+  },
+  {
+   "site": "sse",
+   "id": "cassini",
+   "route": "cassini",
+   "name": "Cassini-Huygens",
+   "short": "Cassini",
+   "start": "1997-10-15",
+   "end": "2017-09-15",
+   "status": "ended",
+   "targets": [
+    "saturn",
+    "titan"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "ASI"
+   ],
+   "agency": {
+    "fr": "NASA (JPL), ESA (sonde Huygens) et ASI (antenne grand gain)",
+    "en": "NASA (JPL), ESA (Huygens probe) and ASI (high-gain antenna)"
+   },
+   "src": {
+    "fr": {
+     "t": "Cassini : End of Mission, Press Kit (septembre 2017)",
+     "p": "NASA JPL",
+     "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+    },
+    "en": {
+     "t": "Cassini: End of Mission, Press Kit (September 2017)",
+     "p": "NASA JPL",
+     "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Cassini : End of Mission, Press Kit (septembre 2017)",
+     "p": "NASA JPL",
+     "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+    },
+    "en": {
+     "t": "Cassini: End of Mission, Press Kit (September 2017)",
+     "p": "NASA JPL",
+     "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+    }
+   },
+   "events": [
+    {
+     "date": "1998-04-26",
+     "label": {
+      "fr": "Survol : Vénus",
+      "en": "Flyby: Venus"
+     },
+     "src": {
+      "fr": {
+       "t": "Cassini : End of Mission, Press Kit (septembre 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      },
+      "en": {
+       "t": "Cassini: End of Mission, Press Kit (September 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      }
+     }
+    },
+    {
+     "date": "1999-06-24",
+     "label": {
+      "fr": "Survol : Vénus",
+      "en": "Flyby: Venus"
+     },
+     "src": {
+      "fr": {
+       "t": "Cassini : End of Mission, Press Kit (septembre 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      },
+      "en": {
+       "t": "Cassini: End of Mission, Press Kit (September 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      }
+     }
+    },
+    {
+     "date": "1999-08-18",
+     "label": {
+      "fr": "Survol : Terre",
+      "en": "Flyby: Earth"
+     },
+     "src": {
+      "fr": {
+       "t": "Cassini : End of Mission, Press Kit (septembre 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      },
+      "en": {
+       "t": "Cassini: End of Mission, Press Kit (September 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      }
+     }
+    },
+    {
+     "date": "2000-12-30",
+     "label": {
+      "fr": "Survol : Jupiter",
+      "en": "Flyby: Jupiter"
+     },
+     "src": {
+      "fr": {
+       "t": "Cassini : End of Mission, Press Kit (septembre 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      },
+      "en": {
+       "t": "Cassini: End of Mission, Press Kit (September 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      }
+     }
+    },
+    {
+     "date": "2004-07-01",
+     "label": {
+      "fr": "Mise en orbite : Saturne",
+      "en": "Orbit insertion: Saturn"
+     },
+     "src": {
+      "fr": {
+       "t": "Cassini : End of Mission, Press Kit (septembre 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      },
+      "en": {
+       "t": "Cassini: End of Mission, Press Kit (September 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      }
+     }
+    },
+    {
+     "date": "2005-01-14",
+     "label": {
+      "fr": "Atterrissage de Huygens",
+      "en": "Huygens landing"
+     },
+     "src": {
+      "fr": {
+       "t": "Cassini : End of Mission, Press Kit (septembre 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      },
+      "en": {
+       "t": "Cassini: End of Mission, Press Kit (September 2017)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "sse",
+   "id": "lp",
+   "route": "lp",
+   "name": "Lunar Prospector",
+   "short": "Lunar Prospector",
+   "start": "1998-01-07",
+   "end": "1999-07-31",
+   "status": "ended",
+   "targets": [
+    "moon"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (programme Discovery, Ames)",
+    "en": "NASA (Discovery programme, Ames)"
+   },
+   "src": {
+    "t": "Lunar Prospector (1998-001A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-001A"
+   },
+   "endSrc": {
+    "t": "Lunar Prospector (1998-001A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-001A"
+   },
+   "events": [
+    {
+     "date": "1998-01-11",
+     "label": {
+      "fr": "Arrivée : Lune",
+      "en": "Arrival: Moon"
+     },
+     "src": {
+      "t": "Lunar Prospector (1998-001A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-001A"
+     }
+    }
+   ]
+  },
+  {
+   "site": "cs",
+   "id": "iss",
+   "route": "iss",
+   "name": {
+    "fr": "Station spatiale internationale",
+    "en": "International Space Station"
+   },
+   "short": "ISS",
+   "start": "1998-11-20",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "JAXA",
+    "CSA",
+    "russia"
+   ],
+   "agency": {
+    "fr": "NASA, Roscosmos, ESA, JAXA, ASC",
+    "en": "NASA, Roscosmos, ESA, JAXA, CSA"
+   },
+   "src": {
+    "fr": {
+     "t": "Assembly of the International Space Station",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Assembly_of_the_International_Space_Station"
+    },
+    "en": {
+     "t": "Assembly of the International Space Station",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Assembly_of_the_International_Space_Station"
+    }
+   },
+   "events": [
+    {
+     "date": "2000-11-02",
+     "label": {
+      "fr": "Expédition 1",
+      "en": "Expedition 1"
+     },
+     "src": {
+      "fr": {
+       "t": "International Space Station",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/International_Space_Station"
+      },
+      "en": {
+       "t": "International Space Station",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/International_Space_Station"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "obs",
+   "id": "chandra",
+   "route": "chandra",
+   "name": "Chandra X-ray Observatory",
+   "short": "Chandra",
+   "start": "1999-07-23",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, exploité par le Smithsonian Astrophysical Observatory",
+    "en": "NASA, operated by the Smithsonian Astrophysical Observatory"
+   },
+   "src": {
+    "t": "Chandra Mission Milestones",
+    "p": "Chandra X-ray Center",
+    "u": "https://chandra.harvard.edu/about/mission_milestones.html"
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "xmm",
+   "route": "xmm",
+   "name": "XMM-Newton",
+   "short": "XMM-Newton",
+   "start": "1999-12-10",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": "ESA",
+   "src": {
+    "t": "XMM-Newton factsheet",
+    "p": "ESA",
+    "u": "https://www.esa.int/Science_Exploration/Space_Science/XMM-Newton/XMM-Newton_factsheet"
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "terra",
+   "route": "terra",
+   "name": "Terra",
+   "short": "Terra",
+   "start": "1999-12-18",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "CSA"
+   ],
+   "agency": {
+    "fr": "NASA, avec le Japon (METI, instrument ASTER) et le Canada (ASC, instrument MOPITT)",
+    "en": "NASA, with Japan (METI, ASTER instrument) and Canada (CSA, MOPITT instrument)"
+   },
+   "src": {
+    "t": "About Terra (Quick Facts, Terra Status)",
+    "p": "NASA",
+    "u": "https://terra.nasa.gov/about"
+   },
+   "events": [
+    {
+     "date": "2020-02",
+     "label": {
+      "fr": "Début de la dérive de l'orbite",
+      "en": "Start of the orbit drift"
+     },
+     "src": {
+      "t": "About Terra (Quick Facts, Terra Status)",
+      "p": "NASA",
+      "u": "https://terra.nasa.gov/about"
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "protonm",
+   "route": "protonm",
+   "name": "Proton-M",
+   "short": "Proton-M",
+   "start": "2001-04-07",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "russia"
+   ],
+   "agency": {
+    "fr": "Roscosmos ; construit par Khrounitchev",
+    "en": "Roscosmos; built by Khrunichev"
+   },
+   "src": {
+    "fr": {
+     "t": "Proton-M (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Proton-M"
+    },
+    "en": {
+     "t": "Proton-M (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Proton-M"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "ody",
+   "route": "ody",
+   "name": "2001 Mars Odyssey",
+   "short": "Mars Odyssey",
+   "start": "2001-04-07",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "mars"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (JPL), construite par Lockheed Martin ; détecteur HEND fourni par l'IKI (Russie)",
+    "en": "NASA (JPL), built by Lockheed Martin; HEND detector provided by IKI (Russia)"
+   },
+   "src": {
+    "fr": {
+     "t": "2001 Mars Odyssey Arrival, Press Kit (octobre 2001)",
+     "p": "NASA JPL",
+     "u": "https://www.jpl.nasa.gov/news/press_kits/odysseyarrival.pdf"
+    },
+    "en": {
+     "t": "2001 Mars Odyssey Arrival, Press Kit (October 2001)",
+     "p": "NASA JPL",
+     "u": "https://www.jpl.nasa.gov/news/press_kits/odysseyarrival.pdf"
+    }
+   },
+   "events": [
+    {
+     "date": "2001-10-24",
+     "label": {
+      "fr": "Arrivée : Mars",
+      "en": "Arrival: Mars"
+     },
+     "src": {
+      "fr": {
+       "t": "2001 Mars Odyssey Arrival, Press Kit (octobre 2001)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/odysseyarrival.pdf"
+      },
+      "en": {
+       "t": "2001 Mars Odyssey Arrival, Press Kit (October 2001)",
+       "p": "NASA JPL",
+       "u": "https://www.jpl.nasa.gov/news/press_kits/odysseyarrival.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "obs",
+   "id": "wmap",
+   "route": "wmap",
+   "name": "Wilkinson Microwave Anisotropy Probe",
+   "short": "WMAP",
+   "start": "2001-06-30",
+   "end": "2010-08-19",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (Goddard), avec l'université de Princeton",
+    "en": "NASA (Goddard), with Princeton University"
+   },
+   "src": {
+    "t": "WMAP overview",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+   },
+   "endSrc": {
+    "t": "WMAP overview",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+   },
+   "events": []
+  },
+  {
+   "site": "ln",
+   "id": "h2a",
+   "route": "h2a",
+   "name": "H-IIA",
+   "short": "H-IIA",
+   "start": "2001-08-29",
+   "end": "2025-06-28",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "JAXA"
+   ],
+   "agency": {
+    "fr": "JAXA et Mitsubishi Heavy Industries",
+    "en": "JAXA and Mitsubishi Heavy Industries"
+   },
+   "src": {
+    "fr": {
+     "t": "H-IIA (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/H-IIA"
+    },
+    "en": {
+     "t": "H-IIA (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/H-IIA"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "H-IIA (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/H-IIA"
+    },
+    "en": {
+     "t": "H-IIA (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/H-IIA"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "aqua",
+   "route": "aqua",
+   "name": "Aqua",
+   "short": "Aqua",
+   "start": "2002-05-04",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "JAXA"
+   ],
+   "agency": {
+    "fr": "NASA, avec le Japon (JAXA, instrument AMSR-E) et le Brésil (INPE, instrument HSB) ; plateforme TRW (Northrop Grumman)",
+    "en": "NASA, with Japan (JAXA, AMSR-E instrument) and Brazil (INPE, HSB instrument); TRW (Northrop Grumman) platform"
+   },
+   "src": {
+    "t": "About Aqua: spacecraft and instruments",
+    "p": "NASA",
+    "u": "https://science.nasa.gov/mission/aqua/about-aqua-spacecraft-and-instruments/"
+   },
+   "events": [
+    {
+     "date": "2003-02",
+     "label": {
+      "fr": "Panne de l'instrument HSB",
+      "en": "Failure of the HSB instrument"
+     },
+     "src": {
+      "fr": {
+       "t": "Aqua (page de mission)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      },
+      "en": {
+       "t": "Aqua (mission page)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      }
+     }
+    },
+    {
+     "date": "2011-10",
+     "label": {
+      "fr": "Panne majeure d'AMSR-E",
+      "en": "Major AMSR-E failure"
+     },
+     "src": {
+      "fr": {
+       "t": "Aqua (page de mission)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      },
+      "en": {
+       "t": "Aqua (mission page)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      }
+     }
+    },
+    {
+     "date": "2021-12",
+     "label": {
+      "fr": "Dernière correction d'orbite, début de la dérive",
+      "en": "Last orbit correction, start of the drift"
+     },
+     "src": {
+      "fr": {
+       "t": "Aqua (page de mission)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      },
+      "en": {
+       "t": "Aqua (mission page)",
+       "p": "NASA",
+       "u": "https://science.nasa.gov/mission/aqua/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "atlas5",
+   "route": "atlas5",
+   "name": "Atlas V",
+   "short": "Atlas V",
+   "start": "2002-08-21",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ULA"
+   ],
+   "agency": {
+    "fr": "United Launch Alliance (développé par Lockheed Martin)",
+    "en": "United Launch Alliance (developed by Lockheed Martin)"
+   },
+   "src": {
+    "fr": {
+     "t": "Atlas V (article encyclopédique, figures de l'infobox et tableau des versions)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Atlas_V"
+    },
+    "en": {
+     "t": "Atlas V (encyclopedia article, infobox figures and table of versions)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Atlas_V"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "integral",
+   "route": "integral",
+   "name": "International Gamma-Ray Astrophysics Laboratory",
+   "short": "INTEGRAL",
+   "start": "2002-10-17",
+   "end": "2025-02-28",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA",
+    "CNES"
+   ],
+   "agency": {
+    "fr": "ESA, avec la Russie et les États-Unis ; spectromètre SPI sous maîtrise d'œuvre du CNES",
+    "en": "ESA, with Russia and the United States; SPI spectrometer with CNES as prime contractor"
+   },
+   "src": {
+    "t": "INTEGRAL fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/integral/-/47360-fact-sheet"
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Mission accomplished for Integral, ESA's gamma-ray telescope (28 février 2025)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Science_Exploration/Space_Science/Integral/Mission_accomplished_for_Integral_ESA_s_gamma-ray_telescope"
+    },
+    "en": {
+     "t": "Mission accomplished for Integral, ESA's gamma-ray telescope (28 February 2025)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Science_Exploration/Space_Science/Integral/Mission_accomplished_for_Integral_ESA_s_gamma-ray_telescope"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "mex",
+   "route": "mex",
+   "name": "Mars Express",
+   "short": "Mars Express",
+   "start": "2003-06-02",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "mars"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": "ESA",
+   "src": {
+    "t": "Mars Express factsheet",
+    "p": "ESA",
+    "u": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express_factsheet"
+   },
+   "events": [
+    {
+     "date": "2003-12-25",
+     "label": {
+      "fr": "Arrivée : Mars",
+      "en": "Arrival: Mars"
+     },
+     "src": {
+      "t": "Mars Express factsheet",
+      "p": "ESA",
+      "u": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express_factsheet"
+     }
+    }
+   ]
+  },
+  {
+   "site": "obs",
+   "id": "spitzer",
+   "route": "spitzer",
+   "name": "Spitzer Space Telescope",
+   "short": "Spitzer",
+   "start": "2003-08-25",
+   "end": "2020-01-30",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": "NASA (JPL, Caltech)",
+   "src": {
+    "t": "Spitzer Space Telescope, Quick Facts",
+    "p": "NASA JPL",
+    "u": "https://www.jpl.nasa.gov/news/press_kits/spitzer/quick-facts"
+   },
+   "endSrc": {
+    "t": "Spitzer Mission Overview",
+    "p": "IRSA (Caltech/IPAC)",
+    "u": "https://irsa.ipac.caltech.edu/data/SPITZER/docs/spitzermission/missionoverview"
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "aura",
+   "route": "aura",
+   "name": "Aura",
+   "short": "Aura",
+   "start": "2004-07-15",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, avec les Pays-Bas et la Finlande (OMI) et le Royaume-Uni (HIRDLS)",
+    "en": "NASA, with the Netherlands and Finland (OMI) and the United Kingdom (HIRDLS)"
+   },
+   "src": {
+    "t": "Aura (satellite)",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Aura_(satellite)"
+   },
+   "events": [
+    {
+     "date": "2008",
+     "label": {
+      "fr": "Panne de HIRDLS",
+      "en": "HIRDLS failure"
+     },
+     "src": {
+      "t": "Aura (eoPortal)",
+      "p": "ESA eoPortal",
+      "u": "https://www.eoportal.org/satellite-missions/aura"
+     }
+    }
+   ]
+  },
+  {
+   "site": "sse",
+   "id": "messenger",
+   "route": "messenger",
+   "name": "MESSENGER",
+   "short": "MESSENGER",
+   "start": "2004-08-03",
+   "end": "2015-04-30",
+   "status": "ended",
+   "targets": [
+    "mercury",
+    "venus"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": "NASA",
+   "src": {
+    "t": "MESSENGER (2004-030A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+   },
+   "endSrc": {
+    "t": "MESSENGER (2004-030A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+   },
+   "events": [
+    {
+     "date": "2005-08-02",
+     "label": {
+      "fr": "Survol : Terre",
+      "en": "Flyby: Earth"
+     },
+     "src": {
+      "t": "MESSENGER (2004-030A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+     }
+    },
+    {
+     "date": "2006-10-24",
+     "label": {
+      "fr": "Survol : Vénus",
+      "en": "Flyby: Venus"
+     },
+     "src": {
+      "t": "MESSENGER (2004-030A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+     }
+    },
+    {
+     "date": "2007-06-05",
+     "label": {
+      "fr": "Survol : Vénus",
+      "en": "Flyby: Venus"
+     },
+     "src": {
+      "t": "MESSENGER (2004-030A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+     }
+    },
+    {
+     "date": "2008-01-14",
+     "label": {
+      "fr": "Survol : Mercure",
+      "en": "Flyby: Mercury"
+     },
+     "src": {
+      "t": "MESSENGER (2004-030A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+     }
+    },
+    {
+     "date": "2008-10-06",
+     "label": {
+      "fr": "Survol : Mercure",
+      "en": "Flyby: Mercury"
+     },
+     "src": {
+      "t": "MESSENGER (2004-030A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+     }
+    },
+    {
+     "date": "2009-09-29",
+     "label": {
+      "fr": "Survol : Mercure",
+      "en": "Flyby: Mercury"
+     },
+     "src": {
+      "t": "MESSENGER (2004-030A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+     }
+    },
+    {
+     "date": "2011-03-18",
+     "label": {
+      "fr": "Mise en orbite : Mercure",
+      "en": "Orbit insertion: Mercury"
+     },
+     "src": {
+      "t": "MESSENGER (2004-030A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "soyuz2",
+   "route": "soyuz2",
+   "name": {
+    "fr": "Soyouz-2",
+    "en": "Soyuz-2"
+   },
+   "short": {
+    "fr": "Soyouz",
+    "en": "Soyuz"
+   },
+   "start": "2004-11-08",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "russia"
+   ],
+   "agency": {
+    "fr": "Roscosmos ; construit par RKTs Progress",
+    "en": "Roscosmos; built by RKTs Progress"
+   },
+   "src": {
+    "fr": {
+     "t": "Soyuz-2 (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Soyuz-2"
+    },
+    "en": {
+     "t": "Soyuz-2 (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Soyuz-2"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "swift",
+   "route": "swift",
+   "name": "Neil Gehrels Swift Observatory",
+   "short": "Swift",
+   "start": "2004-11-20",
+   "end": "2026-10-20",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, avec l'Italie et le Royaume-Uni ; opérations à Penn State",
+    "en": "NASA, with Italy and the United Kingdom; operations at Penn State"
+   },
+   "src": {
+    "fr": {
+     "t": "Neil Gehrels Swift Observatory",
+     "p": "Wikipédia (en anglais)",
+     "u": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory"
+    },
+    "en": {
+     "t": "Neil Gehrels Swift Observatory (Wikipedia)",
+     "p": "Wikipédia (en anglais)",
+     "u": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "NASA's Swift Mission Ends (23 octobre 2026)",
+     "p": "NASA Science",
+     "u": "https://science.nasa.gov/missions/swift/nasas-swift-mission-ends/"
+    },
+    "en": {
+     "t": "NASA's Swift Mission Ends (23 October 2026)",
+     "p": "NASA Science",
+     "u": "https://science.nasa.gov/missions/swift/nasas-swift-mission-ends/"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "mro",
+   "route": "mro",
+   "name": "Mars Reconnaissance Orbiter",
+   "short": "MRO",
+   "start": "2005-08-12",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "mars"
+   ],
+   "agencies": [
+    "NASA",
+    "ASI"
+   ],
+   "agency": {
+    "fr": "NASA (JPL) ; radar SHARAD fourni par l'ASI",
+    "en": "NASA (JPL); SHARAD radar provided by ASI"
+   },
+   "src": {
+    "fr": {
+     "t": "Mars Reconnaissance Orbiter Arrival, Press Kit (mars 2006)",
+     "p": "NASA",
+     "u": "https://mars.nasa.gov/files/mro/mro-arrival.pdf"
+    },
+    "en": {
+     "t": "Mars Reconnaissance Orbiter Arrival, Press Kit (March 2006)",
+     "p": "NASA",
+     "u": "https://mars.nasa.gov/files/mro/mro-arrival.pdf"
+    }
+   },
+   "events": [
+    {
+     "date": "2006-03-10",
+     "label": {
+      "fr": "Arrivée : Mars",
+      "en": "Arrival: Mars"
+     },
+     "src": {
+      "fr": {
+       "t": "JPL Horizons, objet -74 (Mars Reconnaissance Orbiter), en-tête de l'objet",
+       "p": "NASA JPL",
+       "u": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
+      },
+      "en": {
+       "t": "JPL Horizons, object -74 (Mars Reconnaissance Orbiter), object header",
+       "p": "NASA JPL",
+       "u": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
+      }
+     }
+    },
+    {
+     "date": "2006-11",
+     "label": {
+      "fr": "Mise en orbite : Mars",
+      "en": "Orbit insertion: Mars"
+     },
+     "src": {
+      "fr": {
+       "t": "Mars Reconnaissance Orbiter Arrival, Press Kit (mars 2006)",
+       "p": "NASA",
+       "u": "https://mars.nasa.gov/files/mro/mro-arrival.pdf"
+      },
+      "en": {
+       "t": "Mars Reconnaissance Orbiter Arrival, Press Kit (March 2006)",
+       "p": "NASA",
+       "u": "https://mars.nasa.gov/files/mro/mro-arrival.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "sse",
+   "id": "vex",
+   "route": "vex",
+   "name": "Venus Express",
+   "short": "Venus Express",
+   "start": "2005-11-09",
+   "end": "2014-12-16",
+   "status": "ended",
+   "targets": [
+    "venus"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": "ESA",
+   "src": {
+    "t": "Venus Express fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/venus-express/-/47115-fact-sheet"
+   },
+   "endSrc": {
+    "t": "Venus Express fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/venus-express/-/47115-fact-sheet"
+   },
+   "events": [
+    {
+     "date": "2006-04-11",
+     "label": {
+      "fr": "Arrivée : Vénus",
+      "en": "Arrival: Venus"
+     },
+     "src": {
+      "t": "Venus Express : Orbit insertion",
+      "p": "ESA",
+      "u": "https://sci.esa.int/web/venus-express/-/38947-orbit-insertion"
+     }
+    }
+   ]
+  },
+  {
+   "site": "sse",
+   "id": "sln",
+   "route": "sln",
+   "name": "Kaguya (SELENE)",
+   "short": "Kaguya",
+   "start": "2007-09-14",
+   "end": "2009-06-10",
+   "status": "ended",
+   "targets": [
+    "moon"
+   ],
+   "agencies": [
+    "JAXA"
+   ],
+   "agency": "JAXA",
+   "src": {
+    "t": "KAGUYA (SELENE) : About the satellite",
+    "p": "JAXA",
+    "u": "https://www.selene.jaxa.jp/en/about/about_sat_e.htm"
+   },
+   "endSrc": {
+    "t": "Kaguya",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/kaguya/"
+   },
+   "events": [
+    {
+     "date": "2007-10-03",
+     "label": {
+      "fr": "Arrivée : Lune",
+      "en": "Arrival: Moon"
+     },
+     "src": {
+      "t": "Kaguya",
+      "p": "NASA Science",
+      "u": "https://science.nasa.gov/mission/kaguya/"
+     }
+    }
+   ]
+  },
+  {
+   "site": "obs",
+   "id": "fermi",
+   "route": "fermi",
+   "name": "Fermi Gamma-ray Space Telescope",
+   "short": "Fermi",
+   "start": "2008-06-11",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA et département de l'Énergie des États-Unis, avec la France, l'Allemagne, l'Italie, le Japon et la Suède",
+    "en": "NASA and the U.S. Department of Energy, with France, Germany, Italy, Japan and Sweden"
+   },
+   "src": {
+    "fr": {
+     "t": "Fermi Gamma-ray Space Telescope, fiche de mission",
+     "p": "NASA Goddard",
+     "u": "https://imagine.gsfc.nasa.gov/educators/programs/fermi/multimedia/docs/fermi_fact_sheet.pdf"
+    },
+    "en": {
+     "t": "Fermi Gamma-ray Space Telescope, mission fact sheet",
+     "p": "NASA Goddard",
+     "u": "https://imagine.gsfc.nasa.gov/educators/programs/fermi/multimedia/docs/fermi_fact_sheet.pdf"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "ch1",
+   "route": "ch1",
+   "name": "Chandrayaan-1",
+   "short": "Chandrayaan-1",
+   "start": "2008-10-22",
+   "end": "2009-08-28",
+   "status": "ended",
+   "targets": [
+    "moon"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "ISRO"
+   ],
+   "agency": {
+    "fr": "ISRO (Inde), avec des instruments de l'ESA, de la NASA et de la Bulgarie",
+    "en": "ISRO (India), with instruments from ESA, NASA and Bulgaria"
+   },
+   "src": {
+    "t": "Chandrayaan-1",
+    "p": "ISRO",
+    "u": "https://www.isro.gov.in/Chandrayaan_1.html"
+   },
+   "endSrc": {
+    "t": "Chandrayaan-1",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/chandrayaan-1/"
+   },
+   "events": [
+    {
+     "date": "2008-11-08",
+     "label": {
+      "fr": "Arrivée : Lune",
+      "en": "Arrival: Moon"
+     },
+     "src": {
+      "t": "Chandrayaan-1",
+      "p": "NASA Science",
+      "u": "https://science.nasa.gov/mission/chandrayaan-1/"
+     }
+    }
+   ]
+  },
+  {
+   "site": "obs",
+   "id": "kepler",
+   "route": "kepler",
+   "name": "Kepler Space Telescope",
+   "short": "Kepler",
+   "start": "2009-03-07",
+   "end": "2018-10-30",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (Ames, JPL), construit par Ball Aerospace",
+    "en": "NASA (Ames, JPL), built by Ball Aerospace"
+   },
+   "src": {
+    "t": "Kepler / K2, In Depth",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/kepler/in-depth/"
+   },
+   "endSrc": {
+    "t": "Kepler / K2, In Depth",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/kepler/in-depth/"
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "herschel",
+   "route": "herschel",
+   "name": "Herschel Space Observatory",
+   "short": "Herschel",
+   "start": "2009-05-14",
+   "end": "2013-04-29",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA, avec la NASA ; instruments de consortiums européens",
+    "en": "ESA, with NASA; instruments from European consortia"
+   },
+   "src": {
+    "t": "Herschel fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/herschel/47356-fact-sheet"
+   },
+   "endSrc": {
+    "t": "Herschel fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/herschel/47356-fact-sheet"
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "planck",
+   "route": "planck",
+   "name": "Planck",
+   "short": "Planck",
+   "start": "2009-05-14",
+   "end": "2013-10-23",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA ; HFI dirigé par l'IAS (Orsay, France), LFI par l'Italie",
+    "en": "ESA; HFI led by the IAS (Orsay, France), LFI by Italy"
+   },
+   "src": {
+    "t": "Planck fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/planck/-/47365-fact-sheet"
+   },
+   "endSrc": {
+    "t": "Planck fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/planck/-/47365-fact-sheet"
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "lro",
+   "route": "lro",
+   "name": "Lunar Reconnaissance Orbiter",
+   "short": "LRO",
+   "start": "2009-06-18",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "moon"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": "NASA (Goddard)",
+   "src": {
+    "t": "Lunar Reconnaissance Orbiter (2009-031A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2009-031A"
+   },
+   "events": [
+    {
+     "date": "2009-06-23",
+     "label": {
+      "fr": "Arrivée : Lune",
+      "en": "Arrival: Moon"
+     },
+     "src": {
+      "t": "Lunar Reconnaissance Orbiter (2009-031A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2009-031A"
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "falcon9",
+   "route": "falcon9",
+   "name": "Falcon 9 Block 5",
+   "short": "Falcon 9",
+   "start": "2010-06-04",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "SpaceX"
+   ],
+   "agency": "SpaceX",
+   "src": {
+    "fr": {
+     "t": "Falcon 9 (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Falcon_9"
+    },
+    "en": {
+     "t": "Falcon 9 (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Falcon_9"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "grail",
+   "route": "grail",
+   "name": {
+    "fr": "GRAIL (Ebb et Flow)",
+    "en": "GRAIL (Ebb and Flow)"
+   },
+   "short": "GRAIL",
+   "start": "2011-09-10",
+   "end": "2012-12-17",
+   "status": "ended",
+   "targets": [
+    "moon"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (JPL, programme Discovery), sondes construites par Lockheed Martin",
+    "en": "NASA (JPL, Discovery programme), spacecraft built by Lockheed Martin"
+   },
+   "src": {
+    "t": "GRAIL-A (2011-046A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-046A"
+   },
+   "endSrc": {
+    "t": "GRAIL-A (2011-046A)",
+    "p": "NASA NSSDCA",
+    "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-046A"
+   },
+   "events": [
+    {
+     "date": "2011-12-31",
+     "label": {
+      "fr": "Arrivée : Lune",
+      "en": "Arrival: Moon"
+     },
+     "src": {
+      "t": "GRAIL-A (2011-046A)",
+      "p": "NASA NSSDCA",
+      "u": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-046A"
+     }
+    }
+   ]
+  },
+  {
+   "site": "eo",
+   "id": "jpss",
+   "route": "jpss",
+   "name": {
+    "fr": "JPSS : Suomi NPP, NOAA-20 et NOAA-21",
+    "en": "JPSS: Suomi NPP, NOAA-20 and NOAA-21"
+   },
+   "short": "JPSS",
+   "start": "2011-10-28",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "NOAA"
+   ],
+   "agency": {
+    "fr": "NOAA (exploitation) et NASA (construction, lancement) ; satellites Ball Aerospace (Suomi NPP, NOAA-20) et Northrop Grumman (NOAA-21)",
+    "en": "NOAA (operations) and NASA (building, launch); Ball Aerospace (Suomi NPP, NOAA-20) and Northrop Grumman (NOAA-21) satellites"
+   },
+   "src": {
+    "t": "Suomi NPP",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Suomi_NPP"
+   },
+   "events": [
+    {
+     "date": "2017-11-18",
+     "label": {
+      "fr": "Lancement de NOAA-20 (JPSS-1)",
+      "en": "Launch of NOAA-20 (JPSS-1)"
+     },
+     "src": {
+      "t": "NOAA-20",
+      "p": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/NOAA-20"
+     }
+    },
+    {
+     "date": "2022-11-10",
+     "label": {
+      "fr": "Lancement de NOAA-21 (JPSS-2)",
+      "en": "Launch of NOAA-21 (JPSS-2)"
+     },
+     "src": {
+      "t": "NOAA-21",
+      "p": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/NOAA-21"
+     }
+    },
+    {
+     "date": "2026-11-02",
+     "label": {
+      "fr": "Fin de Suomi NPP",
+      "en": "End of Suomi NPP"
+     },
+     "src": {
+      "t": "Suomi NPP",
+      "p": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/Suomi_NPP"
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "vega",
+   "route": "vega",
+   "name": "Vega",
+   "short": "Vega",
+   "start": "2012-02-13",
+   "end": "2024-09-05",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ESA",
+    "ASI",
+    "Arianespace"
+   ],
+   "agency": {
+    "fr": "Arianespace pour l'ESA et l'ASI ; construit par Avio",
+    "en": "Arianespace for ESA and ASI; built by Avio"
+   },
+   "src": {
+    "fr": {
+     "t": "Vega (rocket) (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vega_(rocket)"
+    },
+    "en": {
+     "t": "Vega (rocket) (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vega_(rocket)"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Vega (rocket) (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vega_(rocket)"
+    },
+    "en": {
+     "t": "Vega (rocket) (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vega_(rocket)"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "gaia",
+   "route": "gaia",
+   "name": "Gaia",
+   "short": "Gaia",
+   "start": "2013-12-19",
+   "end": "2025-01-15",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": "ESA",
+   "src": {
+    "t": "Gaia Fact Sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/gaia/47354-fact-sheet"
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Gaia passivation (27 mars 2025)",
+     "p": "ESA Cosmos",
+     "u": "https://www.cosmos.esa.int/web/gaia/home/-/asset_publisher/wEXKCCPdRxv0/content/2025-03-27-gaia-passivation"
+    },
+    "en": {
+     "t": "Gaia passivation (27 March 2025)",
+     "p": "ESA Cosmos",
+     "u": "https://www.cosmos.esa.int/web/gaia/home/-/asset_publisher/wEXKCCPdRxv0/content/2025-03-27-gaia-passivation"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "gpm",
+   "route": "gpm",
+   "name": {
+    "fr": "GPM (Global Precipitation Measurement), satellite principal",
+    "en": "GPM (Global Precipitation Measurement), core observatory"
+   },
+   "short": "GPM",
+   "start": "2014-02-27",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "JAXA"
+   ],
+   "agency": {
+    "fr": "NASA et JAXA",
+    "en": "NASA and JAXA"
+   },
+   "src": {
+    "t": "Global Precipitation Measurement",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Global_Precipitation_Measurement"
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "sentinel1",
+   "route": "sentinel1",
+   "name": "Sentinel-1",
+   "short": "Sentinel-1",
+   "start": "2014-04-03",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA et Union européenne (programme Copernicus) ; satellites Thales Alenia Space, radar Airbus",
+    "en": "ESA and European Union (Copernicus programme); Thales Alenia Space satellites, Airbus radar"
+   },
+   "src": {
+    "t": "Sentinel-1, Facts and figures",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+   },
+   "events": [
+    {
+     "date": "2016-04-25",
+     "label": {
+      "fr": "Lancement de Sentinel-1B",
+      "en": "Launch of Sentinel-1B"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2022-08",
+     "label": {
+      "fr": "Fin de Sentinel-1B",
+      "en": "End of Sentinel-1B"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2024-12-05",
+     "label": {
+      "fr": "Lancement de Sentinel-1C",
+      "en": "Launch of Sentinel-1C"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2025-11-04",
+     "label": {
+      "fr": "Lancement de Sentinel-1D",
+      "en": "Launch of Sentinel-1D"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2026-06",
+     "label": {
+      "fr": "Fin de Sentinel-1A",
+      "en": "End of Sentinel-1A"
+     },
+     "src": {
+      "t": "Sentinel-1, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Facts_and_figures"
+     }
+    }
+   ]
+  },
+  {
+   "site": "eo",
+   "id": "oco2",
+   "route": "oco2",
+   "name": "OCO-2 (Orbiting Carbon Observatory 2)",
+   "short": "OCO-2",
+   "start": "2014-07-02",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (JPL) ; satellite Orbital Sciences",
+    "en": "NASA (JPL); Orbital Sciences satellite"
+   },
+   "src": {
+    "t": "Orbiting Carbon Observatory 2",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Orbiting_Carbon_Observatory_2"
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "smap",
+   "route": "smap",
+   "name": "SMAP (Soil Moisture Active Passive)",
+   "short": "SMAP",
+   "start": "2015-01-31",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (JPL), avec l'Agence spatiale canadienne",
+    "en": "NASA (JPL), with the Canadian Space Agency"
+   },
+   "src": {
+    "t": "Soil Moisture Active Passive",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Soil_Moisture_Active_Passive"
+   },
+   "events": [
+    {
+     "date": "2015-07",
+     "label": {
+      "fr": "Panne du radar",
+      "en": "Radar failure"
+     },
+     "src": {
+      "t": "SMAP (eoPortal)",
+      "p": "ESA eoPortal",
+      "u": "https://www.eoportal.org/satellite-missions/smap"
+     }
+    }
+   ]
+  },
+  {
+   "site": "eo",
+   "id": "sentinel2",
+   "route": "sentinel2",
+   "name": "Sentinel-2",
+   "short": "Sentinel-2",
+   "start": "2015-06-23",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA et Union européenne (programme Copernicus) ; satellites et caméra Airbus",
+    "en": "ESA and European Union (Copernicus programme); Airbus satellites and camera"
+   },
+   "src": {
+    "t": "Sentinel-2, Facts and figures",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Facts_and_figures"
+   },
+   "events": [
+    {
+     "date": "2017-03-07",
+     "label": {
+      "fr": "Lancement de Sentinel-2B",
+      "en": "Launch of Sentinel-2B"
+     },
+     "src": {
+      "t": "Sentinel-2, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2024-09-05",
+     "label": {
+      "fr": "Lancement de Sentinel-2C",
+      "en": "Launch of Sentinel-2C"
+     },
+     "src": {
+      "t": "Sentinel-2, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Facts_and_figures"
+     }
+    }
+   ]
+  },
+  {
+   "site": "eo",
+   "id": "sentinel3",
+   "route": "sentinel3",
+   "name": "Sentinel-3",
+   "short": "Sentinel-3",
+   "start": "2016-02-16",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "ESA",
+    "EUMETSAT"
+   ],
+   "agency": {
+    "fr": "ESA et Union européenne (programme Copernicus), exploité avec EUMETSAT ; satellites Thales Alenia Space",
+    "en": "ESA and European Union (Copernicus programme), operated with EUMETSAT; Thales Alenia Space satellites"
+   },
+   "src": {
+    "t": "Sentinel-3, Facts and figures",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3/Facts_and_figures"
+   },
+   "events": [
+    {
+     "date": "2018-04-25",
+     "label": {
+      "fr": "Lancement de Sentinel-3B",
+      "en": "Launch of Sentinel-3B"
+     },
+     "src": {
+      "t": "Sentinel-3, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3/Facts_and_figures"
+     }
+    },
+    {
+     "date": "2026-09-15",
+     "label": {
+      "fr": "Lancement de Sentinel-3C",
+      "en": "Launch of Sentinel-3C"
+     },
+     "src": {
+      "t": "Sentinel-3, Facts and figures",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3/Facts_and_figures"
+     }
+    }
+   ]
+  },
+  {
+   "site": "sse",
+   "id": "tgo",
+   "route": "tgo",
+   "name": "ExoMars Trace Gas Orbiter",
+   "short": "TGO",
+   "start": "2016-03-14",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "mars"
+   ],
+   "agencies": [
+    "ESA",
+    "russia"
+   ],
+   "agency": {
+    "fr": "ESA et Roscosmos (instruments ACS et FREND menés par l'IKI, Moscou)",
+    "en": "ESA and Roscosmos (ACS and FREND instruments led by IKI, Moscow)"
+   },
+   "src": {
+    "fr": {
+     "t": "ExoMars Factsheet (octobre 2016)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_Factsheet"
+    },
+    "en": {
+     "t": "ExoMars Factsheet (October 2016)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_Factsheet"
+    }
+   },
+   "events": [
+    {
+     "date": "2016-10-19",
+     "label": {
+      "fr": "Arrivée : Mars",
+      "en": "Arrival: Mars"
+     },
+     "src": {
+      "fr": {
+       "t": "ExoMars Factsheet (octobre 2016)",
+       "p": "ESA",
+       "u": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_Factsheet"
+      },
+      "en": {
+       "t": "ExoMars Factsheet (October 2016)",
+       "p": "ESA",
+       "u": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_Factsheet"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "cz5",
+   "route": "cz5",
+   "name": {
+    "fr": "Longue Marche 5",
+    "en": "Long March 5"
+   },
+   "short": {
+    "fr": "Longue Marche 5",
+    "en": "Long March 5"
+   },
+   "start": "2016-11-03",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "china"
+   ],
+   "agency": {
+    "fr": "CASC ; construit par la CALT",
+    "en": "CASC; built by CALT"
+   },
+   "src": {
+    "fr": {
+     "t": "Long March 5 (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Long_March_5"
+    },
+    "en": {
+     "t": "Long March 5 (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Long_March_5"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "sentinel5p",
+   "route": "sentinel5p",
+   "name": "Sentinel-5 Precursor",
+   "short": "Sentinel-5P",
+   "start": "2017-10-13",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "ESA",
+    "DLR"
+   ],
+   "agency": {
+    "fr": "ESA, Netherlands Space Office et Union européenne (Copernicus) ; satellite Airbus ; données traitées par le DLR",
+    "en": "ESA, Netherlands Space Office and European Union (Copernicus); Airbus satellite; data processed by DLR"
+   },
+   "src": {
+    "t": "Sentinel-5P, Facts and figures",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/Facts_and_figures"
+   },
+   "events": []
+  },
+  {
+   "site": "ln",
+   "id": "falconheavy",
+   "route": "falconheavy",
+   "name": "Falcon Heavy",
+   "short": "Falcon Heavy",
+   "start": "2018-02-06",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "SpaceX"
+   ],
+   "agency": "SpaceX",
+   "src": {
+    "fr": {
+     "t": "Falcon Heavy (article encyclopédique ; capacités d'après SpaceX, « Capabilities & Services »)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Falcon_Heavy"
+    },
+    "en": {
+     "t": "Falcon Heavy (encyclopedia article; capabilities per SpaceX, “Capabilities & Services”)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Falcon_Heavy"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "tess",
+   "route": "tess",
+   "name": "Transiting Exoplanet Survey Satellite",
+   "short": "TESS",
+   "start": "2018-04-18",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, mission dirigée par le MIT",
+    "en": "NASA, mission led by MIT"
+   },
+   "src": {
+    "t": "Winn 2024, The Transiting Exoplanet Survey Satellite",
+    "p": "arXiv:2410.12905",
+    "u": "https://arxiv.org/abs/2410.12905"
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "gracefo",
+   "route": "gracefo",
+   "name": "GRACE-FO",
+   "short": "GRACE-FO",
+   "start": "2018-05-22",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (JPL) et GFZ (Allemagne) ; satellites Airbus",
+    "en": "NASA (JPL) and GFZ (Germany); Airbus satellites"
+   },
+   "src": {
+    "t": "GRACE-FO (Gravity Recovery and Climate Experiment Follow-On)",
+    "p": "GFZ",
+    "u": "https://www.gfz.de/en/section/global-geomonitoring-and-gravity-field/projects/grace-fo-gravity-recovery-and-climate-experiment-follow-on-mission"
+   },
+   "events": [
+    {
+     "date": "2019-01",
+     "label": {
+      "fr": "Début de la phase scientifique",
+      "en": "Start of the science phase"
+     },
+     "src": {
+      "t": "GRACE-FO (eoPortal)",
+      "p": "ESA eoPortal",
+      "u": "https://www.eoportal.org/satellite-missions/grace-fo"
+     }
+    }
+   ]
+  },
+  {
+   "site": "eo",
+   "id": "icesat2",
+   "route": "icesat2",
+   "name": "ICESat-2",
+   "short": "ICESat-2",
+   "start": "2018-09-15",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA ; plateforme Northrop Grumman",
+    "en": "NASA; Northrop Grumman platform"
+   },
+   "src": {
+    "t": "ICESat-2 (eoPortal)",
+    "p": "ESA eoPortal",
+    "u": "https://www.eoportal.org/satellite-missions/icesat-2"
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "cheops",
+   "route": "cheops",
+   "name": "CHaracterising ExOPlanet Satellite",
+   "short": "CHEOPS",
+   "start": "2019-12-18",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA et la Suisse, avec dix autres pays européens dont la France",
+    "en": "ESA and Switzerland, with ten other European countries including France"
+   },
+   "src": {
+    "t": "Benz et al. 2021, The CHEOPS mission, Experimental Astronomy 51, 109",
+    "p": "arXiv",
+    "u": "https://arxiv.org/abs/2009.11633"
+   },
+   "events": []
+  },
+  {
+   "site": "cs",
+   "id": "dragon",
+   "route": "dragon",
+   "name": "Crew Dragon",
+   "short": "Crew Dragon",
+   "start": "2020-05-30",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "NASA",
+    "SpaceX"
+   ],
+   "agency": {
+    "fr": "SpaceX ; vols pour la NASA et vols privés",
+    "en": "SpaceX; flights for NASA and private flights"
+   },
+   "src": {
+    "fr": {
+     "t": "SpaceX Dragon 2",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/SpaceX_Dragon_2"
+    },
+    "en": {
+     "t": "SpaceX Dragon 2",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/SpaceX_Dragon_2"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "sentinel6",
+   "route": "sentinel6",
+   "name": {
+    "fr": "Sentinel-6 Michael Freilich et Sentinel-6B",
+    "en": "Sentinel-6 Michael Freilich and Sentinel-6B"
+   },
+   "short": "Sentinel-6",
+   "start": "2020-11-21",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "CNES",
+    "NOAA",
+    "EUMETSAT"
+   ],
+   "agency": {
+    "fr": "Union européenne (Copernicus), ESA, EUMETSAT, NASA, NOAA, avec le CNES ; satellites Airbus",
+    "en": "European Union (Copernicus), ESA, EUMETSAT, NASA, NOAA, with CNES; Airbus satellites"
+   },
+   "src": {
+    "t": "Sentinel-6",
+    "p": "ESA",
+    "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-6"
+   },
+   "events": [
+    {
+     "date": "2025-11-17",
+     "label": {
+      "fr": "Lancement de Sentinel-6B",
+      "en": "Launch of Sentinel-6B"
+     },
+     "src": {
+      "t": "Sentinel-6",
+      "p": "ESA",
+      "u": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-6"
+     }
+    }
+   ]
+  },
+  {
+   "site": "cs",
+   "id": "tiangong",
+   "route": "tiangong",
+   "name": {
+    "fr": "Station spatiale chinoise Tiangong",
+    "en": "Tiangong space station"
+   },
+   "short": "Tiangong",
+   "start": "2021-04-29",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "china"
+   ],
+   "agency": {
+    "fr": "CMSA (Agence chinoise des vols habités)",
+    "en": "CMSA (China Manned Space Agency)"
+   },
+   "src": {
+    "fr": {
+     "t": "Tiangong space station",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Tiangong_space_station"
+    },
+    "en": {
+     "t": "Tiangong space station",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Tiangong_space_station"
+    }
+   },
+   "events": [
+    {
+     "date": "2021-06-17",
+     "label": "Shenzhou 12",
+     "src": {
+      "fr": {
+       "t": "Tiangong space station",
+       "p": "Wikipédia (en)",
+       "u": "https://en.wikipedia.org/wiki/Tiangong_space_station"
+      },
+      "en": {
+       "t": "Tiangong space station",
+       "p": "Wikipedia (en)",
+       "u": "https://en.wikipedia.org/wiki/Tiangong_space_station"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "eo",
+   "id": "landsat9",
+   "route": "landsat9",
+   "name": "Landsat 9",
+   "short": "Landsat 9",
+   "start": "2021-09-27",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "USGS"
+   ],
+   "agency": {
+    "fr": "NASA et USGS ; plateforme Northrop Grumman",
+    "en": "NASA and USGS; Northrop Grumman platform"
+   },
+   "src": {
+    "t": "Landsat 9",
+    "p": "USGS",
+    "u": "https://www.usgs.gov/landsat-missions/landsat-9"
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "jwst",
+   "route": "jwst",
+   "name": "James Webb Space Telescope",
+   "short": "JWST",
+   "start": "2021-12-25",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "CSA"
+   ],
+   "agency": {
+    "fr": "NASA / ESA / ASC",
+    "en": "NASA / ESA / CSA"
+   },
+   "src": {
+    "t": "Webb Fact Sheet",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/webb/fact-sheet"
+   },
+   "events": []
+  },
+  {
+   "site": "ln",
+   "id": "vegac",
+   "route": "vegac",
+   "name": "Vega-C",
+   "short": "Vega-C",
+   "start": "2022-07-13",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA, Avio ; exploité par Avio",
+    "en": "ESA, Avio; operated by Avio"
+   },
+   "src": {
+    "t": "Vega-C",
+    "p": "CNES, Centre spatial guyanais",
+    "u": "https://centrespatialguyanais.cnes.fr/en/vega-c"
+   },
+   "events": []
+  },
+  {
+   "site": "sse",
+   "id": "kplo",
+   "route": "kplo",
+   "name": "Danuri (KPLO)",
+   "short": "Danuri",
+   "start": "2022-08-04",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "moon"
+   ],
+   "agencies": [
+    "NASA",
+    "KARI"
+   ],
+   "agency": {
+    "fr": "KARI (Corée du Sud), avec une caméra de la NASA",
+    "en": "KARI (South Korea), with a NASA camera"
+   },
+   "src": {
+    "fr": {
+     "t": "NASA's ShadowCam Launches Aboard Korea Pathfinder Lunar Orbiter (4 août 2022)",
+     "p": "NASA",
+     "u": "https://www.nasa.gov/blogs/missions/2022/08/04/nasas-shadowcam-launches-aboard-korea-pathfinder-lunar-orbiter"
+    },
+    "en": {
+     "t": "NASA's ShadowCam Launches Aboard Korea Pathfinder Lunar Orbiter (4 August 2022)",
+     "p": "NASA",
+     "u": "https://www.nasa.gov/blogs/missions/2022/08/04/nasas-shadowcam-launches-aboard-korea-pathfinder-lunar-orbiter"
+    }
+   },
+   "events": [
+    {
+     "date": "2022-12-27",
+     "label": {
+      "fr": "Arrivée : Lune",
+      "en": "Arrival: Moon"
+     },
+     "src": {
+      "fr": {
+       "t": "Danuri's lunar orbit makes Korea 7th nation to send craft to moon (29 décembre 2022)",
+       "p": "Korea.net",
+       "u": "https://www.korea.net/NewsFocus/Sci-Tech/view?articleId=226643"
+      },
+      "en": {
+       "t": "Danuri's lunar orbit makes Korea 7th nation to send craft to moon (29 December 2022)",
+       "p": "Korea.net",
+       "u": "https://www.korea.net/NewsFocus/Sci-Tech/view?articleId=226643"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "sls",
+   "route": "sls",
+   "name": "SLS Block 1",
+   "short": "SLS",
+   "start": "2022-11-16",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "NASA",
+    "Boeing"
+   ],
+   "agency": {
+    "fr": "NASA ; Boeing (étage central), Northrop Grumman (propulseurs)",
+    "en": "NASA; Boeing (core stage), Northrop Grumman (boosters)"
+   },
+   "src": {
+    "t": "Space Launch System",
+    "p": "NASA",
+    "u": "https://www.nasa.gov/humans-in-space/space-launch-system/"
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "swot",
+   "route": "swot",
+   "name": "SWOT",
+   "short": "SWOT",
+   "start": "2022-12-16",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "CNES"
+   ],
+   "agency": {
+    "fr": "NASA et CNES, avec l'Agence spatiale canadienne et l'Agence spatiale du Royaume-Uni",
+    "en": "NASA and CNES, with the Canadian Space Agency and the UK Space Agency"
+   },
+   "src": {
+    "t": "SWOT (eoPortal)",
+    "p": "ESA eoPortal",
+    "u": "https://www.eoportal.org/satellite-missions/swot"
+   },
+   "events": [
+    {
+     "date": "2023-07-26",
+     "label": {
+      "fr": "Début de la phase scientifique",
+      "en": "Start of the science phase"
+     },
+     "src": {
+      "t": "SWOT",
+      "p": "CNES",
+      "u": "https://cnes.fr/projets/swot"
+     }
+    }
+   ]
+  },
+  {
+   "site": "eo",
+   "id": "tempo",
+   "route": "tempo",
+   "name": "TEMPO (Tropospheric Emissions: Monitoring of Pollution)",
+   "short": "TEMPO",
+   "start": "2023-04-07",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (centre Langley) et Smithsonian Astrophysical Observatory ; instrument Ball Aerospace, hébergé par le satellite de télécommunications Intelsat 40e (Maxar)",
+    "en": "NASA (Langley center) and Smithsonian Astrophysical Observatory; Ball Aerospace instrument, hosted by the Intelsat 40e communications satellite (Maxar)"
+   },
+   "src": {
+    "t": "Tropospheric Emissions: Monitoring of Pollution",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Tropospheric_Emissions:_Monitoring_of_Pollution"
+   },
+   "events": []
+  },
+  {
+   "site": "ln",
+   "id": "starship",
+   "route": "starship",
+   "name": "Starship",
+   "short": "Starship",
+   "start": "2023-04-20",
+   "end": null,
+   "status": "dev",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "SpaceX"
+   ],
+   "agency": "SpaceX",
+   "src": {
+    "fr": {
+     "t": "SpaceX Starship (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+    },
+    "en": {
+     "t": "SpaceX Starship (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "euclid",
+   "route": "euclid",
+   "name": "Euclid",
+   "short": "Euclid",
+   "start": "2023-07-01",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA (avec la NASA)",
+    "en": "ESA (with NASA)"
+   },
+   "src": {
+    "t": "Euclid Collaboration, Mellier et al. 2025, Euclid. I. Overview of the Euclid mission, A&A (arXiv:2405.13491)",
+    "p": "arXiv",
+    "u": "https://arxiv.org/abs/2405.13491"
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "pace",
+   "route": "pace",
+   "name": "PACE (Plankton, Aerosol, Cloud, ocean Ecosystem)",
+   "short": "PACE",
+   "start": "2024-02-08",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (centre Goddard) ; polarimètre SPEXone néerlandais",
+    "en": "NASA (Goddard center); Dutch SPEXone polarimeter"
+   },
+   "src": {
+    "t": "Plankton, Aerosol, Cloud, ocean Ecosystem",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Plankton,_Aerosol,_Cloud,_ocean_Ecosystem"
+   },
+   "events": [
+    {
+     "date": "2024-04-11",
+     "label": {
+      "fr": "Premières données publiques",
+      "en": "First public data"
+     },
+     "src": {
+      "fr": {
+       "t": "PACE, site du projet",
+       "p": "NASA Goddard",
+       "u": "https://pace.gsfc.nasa.gov/"
+      },
+      "en": {
+       "t": "PACE, project site",
+       "p": "NASA Goddard",
+       "u": "https://pace.gsfc.nasa.gov/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "site": "cs",
+   "id": "starliner",
+   "route": "starliner",
+   "name": "Starliner",
+   "short": "Starliner",
+   "start": "2024-06-05",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "orbit"
+   ],
+   "agencies": [
+    "NASA",
+    "Boeing"
+   ],
+   "agency": {
+    "fr": "Boeing, pour la NASA",
+    "en": "Boeing, for NASA"
+   },
+   "src": {
+    "fr": {
+     "t": "Boeing Starliner",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Boeing_Starliner"
+    },
+    "en": {
+     "t": "Boeing Starliner",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Boeing_Starliner"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "goes",
+   "route": "goes",
+   "name": "GOES-East (GOES-19)",
+   "short": "GOES-East",
+   "start": "2024-06-25",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "NOAA"
+   ],
+   "agency": {
+    "fr": "NOAA (exploitation) et NASA (construction, lancement) ; satellite Lockheed Martin, imageur L3Harris",
+    "en": "NOAA (operations) and NASA (building, launch); Lockheed Martin satellite, L3Harris imager"
+   },
+   "src": {
+    "t": "GOES-19",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/GOES-19"
+   },
+   "events": [
+    {
+     "date": "2024-07-07",
+     "label": {
+      "fr": "Orbite géostationnaire atteinte, renommé GOES-19",
+      "en": "Geostationary orbit reached, renamed GOES-19"
+     },
+     "src": {
+      "t": "GOES-R series (eoPortal)",
+      "p": "ESA eoPortal",
+      "u": "https://www.eoportal.org/satellite-missions/goes-r"
+     }
+    },
+    {
+     "date": "2025-04-07",
+     "label": {
+      "fr": "Mis en service comme GOES-East",
+      "en": "Entered service as GOES-East"
+     },
+     "src": {
+      "t": "GOES-19",
+      "p": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/GOES-19"
+     }
+    }
+   ]
+  },
+  {
+   "site": "ln",
+   "id": "ariane6",
+   "route": "ariane6",
+   "name": "Ariane 64",
+   "short": "Ariane 6",
+   "start": "2024-07-09",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ESA",
+    "Arianespace"
+   ],
+   "agency": {
+    "fr": "ESA, ArianeGroup ; exploité par Arianespace",
+    "en": "ESA, ArianeGroup; operated by Arianespace"
+   },
+   "src": {
+    "fr": {
+     "t": "Europe's new Ariane 6 rocket powers into space (communiqué du premier vol)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Newsroom/Press_Releases/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    },
+    "en": {
+     "t": "Europe's new Ariane 6 rocket powers into space (first flight press release)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Newsroom/Press_Releases/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "eo",
+   "id": "nisar",
+   "route": "nisar",
+   "name": "NISAR (NASA-ISRO Synthetic Aperture Radar)",
+   "short": "NISAR",
+   "start": "2025-07-30",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "earth"
+   ],
+   "agencies": [
+    "NASA",
+    "ISRO"
+   ],
+   "agency": {
+    "fr": "NASA (JPL : radar en bande L, réflecteur) et ISRO (radar en bande S, plateforme, lancement)",
+    "en": "NASA (JPL: L-band radar, reflector) and ISRO (S-band radar, platform, launch)"
+   },
+   "src": {
+    "t": "NISAR (satellite)",
+    "p": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/NISAR_(satellite)"
+   },
+   "events": []
+  },
+  {
+   "site": "cs",
+   "id": "orion",
+   "route": "orion",
+   "name": "Orion",
+   "short": "Orion",
+   "start": "2026-04-01",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "moon",
+    "orbit"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA"
+   ],
+   "agency": {
+    "fr": "NASA ; capsule Lockheed Martin, module de service européen (ESA, Airbus)",
+    "en": "NASA; capsule by Lockheed Martin, European service module (ESA, Airbus)"
+   },
+   "src": {
+    "fr": {
+     "t": "Artemis II",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Artemis_II"
+    },
+    "en": {
+     "t": "Artemis II",
+     "p": "Wikipedia (en)",
+     "u": "https://en.wikipedia.org/wiki/Artemis_II"
+    }
+   },
+   "events": []
+  },
+  {
+   "site": "obs",
+   "id": "roman",
+   "route": "roman",
+   "name": "Nancy Grace Roman Space Telescope",
+   "short": "Roman",
+   "start": "2026-08-30",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "CNES",
+    "JAXA"
+   ],
+   "agency": {
+    "fr": "NASA (avec l'ESA, la JAXA et le CNES)",
+    "en": "NASA (with ESA, JAXA and CNES)"
+   },
+   "src": {
+    "t": "NASA's Roman Space Telescope Launches on Mission to Probe Hidden Universe",
+    "p": "Sci.News",
+    "u": "https://www.sci.news/astronomy/roman-space-telescope-launch-15027.html"
+   },
+   "events": []
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Timeline of the five sites</title>
+<meta name="description" content="Every spacecraft and launcher of the five sites on one timeline, from Sputnik 1 to today, filterable by site, agency, target and status. Each bar opens its sourced fact sheet.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#14171A">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>
+(function(){
+  var d = document.documentElement, t, l;
+  try { t = localStorage.getItem('home-theme'); } catch(e){}
+  if (t === 'dark' || t === 'light') d.setAttribute('data-theme', t);
+  var m = /^#(en|fr)\b/.exec(location.hash || ''); l = m && m[1];
+  if (!l) try { l = localStorage.getItem('home-lang'); } catch(e){}
+  d.lang = (l === 'fr') ? 'fr' : 'en';
+})();
+</script>
+<link rel="stylesheet" href="parcours.css">
+<style>
+/* ---------- frise : pleine largeur ---------- */
+.filters{ display:flex; flex-wrap:wrap; gap:14px 28px; align-items:flex-end; padding:14px 16px; background:var(--sheet); border:1px solid var(--rule); border-radius:6px; }
+.filters fieldset{ border:0; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; }
+.filters legend, .filters label.f{ font-family:var(--f-code); font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--mute); }
+.filters legend{ padding:0; margin:0 0 6px; float:left; width:100%; }
+.filters .chk{ display:flex; align-items:center; gap:6px; font-size:15px; min-height:32px; cursor:pointer; }
+.filters .chk input{ width:18px; height:18px; margin:0; accent-color:var(--ink); }
+.filters .sel{ display:flex; flex-direction:column; gap:4px; }
+.filters select{ min-height:36px; font-size:15px; padding:4px 8px; border:1px solid var(--rule-2); border-radius:4px; background:var(--paper); max-width:340px; }
+.count{ margin:14px 0 6px; font-size:15px; color:var(--ink-2); }
+.legend{ display:flex; flex-wrap:wrap; gap:6px 22px; font-size:14px; color:var(--ink-2); margin:0 0 10px; padding:0; list-style:none; }
+.legend li{ display:flex; align-items:center; gap:8px; }
+.legend .sw{ width:26px; height:10px; border-radius:2px; box-shadow:inset 0 0 0 1px rgba(0,0,0,.6); flex:none; }
+.legend .sw.on{ background:var(--ink-2); clip-path:polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%); }
+.legend .sw.off{ background:var(--ink-2); }
+.legend .sw.dev{ background:repeating-linear-gradient(135deg, var(--ink-2) 0 3px, transparent 3px 6px); }
+.legend .ev{ width:9px; height:9px; transform:rotate(45deg); background:var(--paper); box-shadow:0 0 0 1.5px var(--ink); flex:none; margin:0 4px; }
+
+.tl{ --lab:250px; position:relative; border-top:1px solid var(--rule); }
+.axis{ position:sticky; top:0; z-index:2; display:flex; background:var(--paper); border-bottom:1px solid var(--rule-2); height:30px; }
+.axis .pad{ width:var(--lab); flex:none; }
+.axis .scale{ position:relative; flex:1; margin-right:12px; }
+.axis .scale span{ position:absolute; bottom:5px; transform:translateX(-50%); font-family:var(--f-code); font-size:12px; color:var(--mute); white-space:nowrap; }
+.rows{ list-style:none; margin:0; padding:0; position:relative; }
+.grid{ position:absolute; top:31px; bottom:0; left:var(--lab); right:12px; pointer-events:none; }
+.grid i{ position:absolute; top:0; bottom:0; border-left:1px solid var(--rule); }
+.grid i.epoch{ border-left:2px dashed var(--ink-2); }
+.grid i.now{ border-left:2px solid var(--ink); }
+.row{ display:flex; align-items:center; min-height:26px; border-bottom:1px solid transparent; }
+.row:hover, .row.on{ background:var(--sheet); border-bottom-color:var(--rule); }
+.row .lab{ width:var(--lab); flex:none; display:flex; align-items:center; gap:8px; padding:2px 10px 2px 0; font-size:14px; line-height:1.2; text-decoration:none; min-height:24px; }
+.row .lab:hover b{ text-decoration:underline; }
+.row .lab b{ font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.row .lab .y{ font-family:var(--f-code); font-size:12px; color:var(--mute); margin-left:auto; flex:none; }
+.track{ position:relative; flex:1; height:22px; margin-right:12px; }
+.bar{ position:absolute; top:6px; height:11px; min-width:4px; border-radius:2px; background:var(--c); box-shadow:inset 0 0 0 1px rgba(0,0,0,.6); }
+.bar.on{ clip-path:polygon(0 0, calc(100% - 7px) 0, 100% 50%, calc(100% - 7px) 100%, 0 100%); }
+.bar.dev{ background:repeating-linear-gradient(135deg, var(--c) 0 3px, transparent 3px 6px); }
+.evd{ position:absolute; top:7px; width:9px; height:9px; margin-left:-4.5px; transform:rotate(45deg); background:var(--paper); box-shadow:0 0 0 1.5px var(--ink); }
+.epoch-lab{ display:flex; align-items:center; gap:10px; font-size:13.5px; color:var(--ink-2); margin:8px 0 0; }
+.epoch-lab i{ width:0; height:16px; border-left:2px dashed var(--ink-2); }
+.tip{ position:fixed; z-index:5; max-width:340px; background:var(--ink); color:var(--paper); border-radius:6px; padding:10px 12px; font-size:13.5px; line-height:1.4; pointer-events:none; box-shadow:0 4px 18px rgba(0,0,0,.25); }
+.tip b{ display:block; font-size:14.5px; }
+.tip ul{ margin:6px 0 0; padding-left:16px; }
+.views{ display:flex; gap:6px; margin:24px 0 10px; }
+.views button{ border:1px solid var(--rule-2); background:transparent; border-radius:4px; min-height:38px; padding:4px 14px; font-size:14.5px; font-weight:600; cursor:pointer; }
+.views button[aria-pressed="true"]{ background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.tablewrap{ overflow-x:auto; border:1px solid var(--rule); border-radius:6px; }
+table{ border-collapse:collapse; width:100%; font-size:14px; background:var(--sheet); }
+th, td{ text-align:left; vertical-align:top; padding:7px 10px; border-bottom:1px solid var(--rule); }
+thead th{ font-family:var(--f-code); font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); background:var(--paper); position:sticky; top:0; }
+td.d{ white-space:nowrap; font-family:var(--f-code); font-size:13px; }
+td ul{ margin:0; padding-left:16px; }
+td .sd{ display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; box-shadow:0 0 0 1px var(--rule-2); vertical-align:-1px; }
+.err{ padding:16px; border:1px solid var(--rule-2); border-radius:6px; }
+@media (max-width:760px){ .tl{ --lab:132px; } .row .lab .y{ display:none; } .row .lab{ font-size:13px; } .axis .scale span{ font-size:11px; } }
+@media print{ .filters, .views{ display:none; } .tip{ display:none !important; } }
+</style>
+</head>
+<body data-title-en="Timeline of the five sites" data-title-fr="Frise des cinq sites"
+  data-desc-en="Every spacecraft and launcher of the five sites on one timeline, from Sputnik 1 to today, filterable by site, agency, target and status. Each bar opens its sourced fact sheet."
+  data-desc-fr="Tous les engins et lanceurs des cinq sites sur une même frise, de Spoutnik 1 à aujourd’hui, filtrable par site, agence, cible et état. Chaque barre ouvre sa fiche sourcée.">
+<a class="skip" href="#frise"><span data-l="en">Skip to the timeline</span><span data-l="fr">Aller à la frise</span></a>
+<header class="top">
+  <a class="mark" href="../" data-href="../#{l}">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#14171A"/><circle cx="20" cy="20" r="7" fill="#FFD21F"/><circle cx="44" cy="20" r="7" fill="#2F6FE4"/><circle cx="20" cy="44" r="7" fill="#2FA872"/><circle cx="44" cy="44" r="7" fill="#FF7A2F"/></svg>
+    <span><span data-l="en">Views from space</span><span data-l="fr">Regards depuis l’espace</span></span>
+  </a>
+  <nav class="crumbs" aria-label="Parcours">
+    <a href="frise.html" data-href="frise.html#{l}" aria-current="page"><span data-l="en">Timeline</span><span data-l="fr">Frise</span></a>
+    <a href="./" data-href="./#{l}"><span data-l="en">Classroom sheets</span><span data-l="fr">Fiches pour la classe</span></a>
+  </nav>
+  <div class="tools">
+    <button type="button" id="b-lang" lang="fr" aria-label="Lire en français">FR</button>
+    <button type="button" id="b-theme" aria-label="Dark theme"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 1.5v10a5 5 0 0 1 0-10z" fill="currentColor"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <div class="intro">
+    <p class="kicker"><span data-l="en">Learning path</span><span data-l="fr">Parcours pédagogique</span></p>
+    <h1><span data-l="en">The space age on one timeline</span><span data-l="fr">L’ère spatiale sur une frise</span></h1>
+    <p class="lede" data-l="en">Every telescope, probe, Earth observation satellite, launcher and crewed spacecraft of the five sites, from launch to the end of the mission. Each name opens its fact sheet, where every date is sourced.</p>
+    <p class="lede" data-l="fr">Tous les télescopes, sondes, satellites d’observation de la Terre, lanceurs et vaisseaux habités des cinq sites, du lancement à la fin de la mission. Chaque nom ouvre sa fiche, où chaque date est sourcée.</p>
+  </div>
+
+  <form class="filters" id="filters" aria-labelledby="h-filters">
+    <h2 id="h-filters" class="vh"><span data-l="en">Filters</span><span data-l="fr">Filtres</span></h2>
+    <fieldset id="f-sites"><legend><span data-l="en">Sites</span><span data-l="fr">Sites</span></legend></fieldset>
+    <div class="sel"><label class="f" for="f-agency"><span data-l="en">Agency or country</span><span data-l="fr">Agence ou pays</span></label><select id="f-agency"></select></div>
+    <div class="sel"><label class="f" for="f-target"><span data-l="en">Target</span><span data-l="fr">Cible</span></label><select id="f-target"></select></div>
+    <div class="sel"><label class="f" for="f-status"><span data-l="en">Status</span><span data-l="fr">État</span></label><select id="f-status"></select></div>
+    <div class="sel"><label class="f" for="f-order"><span data-l="en">Order</span><span data-l="fr">Ordre</span></label><select id="f-order"></select></div>
+  </form>
+
+  <p class="count" id="count" aria-live="polite"></p>
+
+  <div class="views" role="group" id="views">
+    <button type="button" id="v-tl" aria-pressed="true"><span data-l="en">Timeline</span><span data-l="fr">Frise</span></button>
+    <button type="button" id="v-tab" aria-pressed="false"><span data-l="en">Table, with sources</span><span data-l="fr">Tableau, avec les sources</span></button>
+  </div>
+
+  <section id="frise" aria-labelledby="h-frise" tabindex="-1">
+    <h2 id="h-frise" class="vh"><span data-l="en">Timeline</span><span data-l="fr">Frise</span></h2>
+    <ul class="legend" id="legend"></ul>
+    <div class="tl" id="tl"></div>
+    <p class="epoch-lab" id="epoch"></p>
+  </section>
+
+  <section id="table" aria-labelledby="h-table" hidden>
+    <h2 id="h-table" class="vh"><span data-l="en">Table, with sources</span><span data-l="fr">Tableau, avec les sources</span></h2>
+    <div class="tablewrap" id="tab" tabindex="0" role="region" aria-labelledby="h-table"></div>
+  </section>
+
+  <p class="note" data-l="en">The timeline is assembled every week from the registers of the five sites: it changes as soon as a site adds a spacecraft or records the end of a mission. A bar ending in an arrow is still in service; a hatched bar is still in development. Diamonds mark the dated steps (arrival, extra satellite of a series, crewed flight…).</p>
+  <p class="note" data-l="fr">La frise est assemblée chaque semaine à partir des registres des cinq sites : elle change dès qu’un site ajoute un engin ou note la fin d’une mission. Une barre terminée par une flèche est encore en service ; une barre hachurée est encore en développement. Les losanges marquent les étapes datées (arrivée, nouveau satellite d’une série, vol habité…).</p>
+</main>
+
+<footer>
+  <span data-l="en">A personal, non-commercial project.</span><span data-l="fr">Un projet personnel, non commercial.</span>
+  <a href="https://github.com/Rolgim/rolgim.github.io/blob/main/tools/timeline.js"><span data-l="en">How the timeline is built</span><span data-l="fr">Comment la frise est construite</span></a>
+  <a href="https://github.com/Rolgim/rolgim.github.io/blob/main/CREDITS.md"><span data-l="en">Credits and licences</span><span data-l="fr">Crédits et licences</span></a>
+</footer>
+<div class="tip" id="tip" hidden aria-hidden="true"></div>
+
+<script src="parcours.js"></script>
+<script>
+/* Frise : lit ../data/timeline.json (assemblé par tools/timeline.js), filtre et dessine. Aucune autre donnée n'est chargée. */
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var TX = {
+    en:{ all:'All', allA:'All agencies and countries', allT:'All targets', allS:'Any status', active:'In service', ended:'Ended', dev:'In development',
+         byDate:'By launch date', bySite:'By site, then date', count:function(n, t){ return n + ' of ' + t + ' shown'; }, now:'in service', today:'today',
+         cols:['Spacecraft', 'Site', 'Start', 'End', 'Agencies and countries', 'Targets', 'Dated steps'], legOn:'in service', legOff:'ended', legDev:'in development', legEv:'dated step',
+         err:'The timeline data could not be loaded.', epoch:'Dashed line: launch of Sputnik 1, the first artificial satellite, 4 October 1957 (source: ', src:'source', none:'none' },
+    fr:{ all:'Tous', allA:'Toutes les agences et tous les pays', allT:'Toutes les cibles', allS:'Tous les états', active:'En service', ended:'Terminé', dev:'En développement',
+         byDate:'Par date de lancement', bySite:'Par site, puis par date', count:function(n, t){ return n + ' sur ' + t + ' affichés'; }, now:'en service', today:'aujourd’hui',
+         cols:['Engin', 'Site', 'Début', 'Fin', 'Agences et pays', 'Cibles', 'Étapes datées'], legOn:'en service', legOff:'terminé', legDev:'en développement', legEv:'étape datée',
+         err:'Les données de la frise n’ont pas pu être chargées.', epoch:'Trait pointillé : lancement de Spoutnik 1, premier satellite artificiel, le 4 octobre 1957 (source : ', src:'source', none:'aucune' }
+  };
+  var MO = { en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], fr:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'] };
+  var D = null, L = 'en', S = { sites:{}, agency:'', target:'', status:'', order:'date', view:'tl' };
+  var TODAY = new Date(), Y0 = 1957, Y1 = TODAY.getFullYear() + 1;
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
+  function tr(v){ return v == null ? '' : typeof v === 'string' ? v : (v[L] || v.en); }
+  function yr(s){ var p = String(s).split('-'), y = +p[0], m = p[1] ? +p[1] - 1 : 0, d = p[2] ? +p[2] - 1 : 0; return y + (m + d / 31) / 12; }
+  function pct(y){ return ((y - Y0) / (Y1 - Y0) * 100).toFixed(3) + '%'; }
+  function fmt(s){ var p = String(s).split('-'); if (p.length === 1) return p[0]; var m = MO[L][+p[1] - 1]; if (p.length === 2) return m + ' ' + p[0]; return (+p[2]) + ' ' + m + ' ' + p[0]; }
+  function COLON(){ return L === 'fr' ? '\u00a0: ' : ': '; }
+  function site(k){ for (var i = 0; i < D.sites.length; i++) if (D.sites[i].key === k) return D.sites[i]; }
+  function href(it){ var s = site(it.site); return s.url + '#' + L + '-' + it.route; }
+  function srcA(s){ s = tr(s); return s && s.u ? '<a href="' + esc(s.u) + '" title="' + esc((s.p ? s.p + ' : ' : '') + s.t) + '">' + TX[L].src + '</a>' : ''; }
+  function agName(k){ return tr(D.agencies[k] != null ? D.agencies[k] : k); }
+  function opts(sel, list, val){ sel.innerHTML = list.map(function(o){ return '<option value="' + esc(o[0]) + '"' + (o[0] === val ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join(''); }
+
+  function controls(){
+    var T = TX[L];
+    $('f-sites').innerHTML = '<legend>' + $('f-sites').querySelector('legend').innerHTML + '</legend>' + D.sites.map(function(s){
+      return '<label class="chk"><input type="checkbox" value="' + s.key + '"' + (S.sites[s.key] !== false ? ' checked' : '') + '><span class="dot ' + s.key + '"></span>' + esc(tr(s.title)) + '</label>'; }).join('');
+    var ag = Object.keys(D.agencies).sort(function(a, b){ return agName(a).localeCompare(agName(b), L); });
+    opts($('f-agency'), [['', T.allA]].concat(ag.map(function(k){ return [k, agName(k)]; })), S.agency);
+    var used = {}; D.items.forEach(function(i){ i.targets.forEach(function(t){ used[t] = 1; }); });
+    opts($('f-target'), [['', T.allT]].concat(Object.keys(D.targets).filter(function(k){ return used[k]; }).map(function(k){ return [k, tr(D.targets[k])]; })), S.target);
+    opts($('f-status'), [['', T.allS], ['active', T.active], ['ended', T.ended], ['dev', T.dev]], S.status);
+    opts($('f-order'), [['date', T.byDate], ['site', T.bySite]], S.order);
+    $('legend').innerHTML = '<li><span class="sw on"></span>' + T.legOn + '</li><li><span class="sw off"></span>' + T.legOff + '</li><li><span class="sw dev"></span>' + T.legDev + '</li><li><span class="ev"></span>' + T.legEv + '</li>';
+    var e = D.epoch; $('epoch').innerHTML = '<i aria-hidden="true"></i><span>' + T.epoch + '<a href="' + esc(e.src.u) + '">' + esc(e.src.p + ', ' + e.src.t) + '</a>).</span>';
+  }
+  function list(){
+    var order = D.sites.map(function(s){ return s.key; });
+    return D.items.filter(function(i){
+      return S.sites[i.site] !== false && (!S.agency || i.agencies.indexOf(S.agency) >= 0) && (!S.target || i.targets.indexOf(S.target) >= 0) && (!S.status || i.status === S.status);
+    }).sort(function(a, b){ return S.order === 'site' && a.site !== b.site ? order.indexOf(a.site) - order.indexOf(b.site) : (a.start < b.start ? -1 : a.start > b.start ? 1 : 0); });
+  }
+  function years(i){ return i.start.slice(0, 4) + '–' + (i.end ? String(i.end).slice(0, 4) : (i.status === 'dev' ? '' : '')); }
+  function draw(){
+    var T = TX[L], items = list(), now = yr(TODAY.toISOString().slice(0, 10));
+    $('count').textContent = T.count(items.length, D.items.length);
+    var ticks = '', grid = '<div class="grid" aria-hidden="true">';
+    for (var y = 1960; y <= Y1; y += 10){ ticks += '<span style="left:' + pct(y) + '">' + y + '</span>'; grid += '<i style="left:' + pct(y) + '"></i>'; }
+    grid += '<i class="epoch" style="left:' + pct(yr(D.epoch.date)) + '"></i><i class="now" style="left:' + pct(now) + '"></i></div>';
+    var rows = items.map(function(i, n){
+      var s = site(i.site), a = yr(i.start), b = i.end ? yr(i.end) : now, on = !i.end;
+      var bar = '<span class="bar' + (i.status === 'dev' ? ' dev' : on ? ' on' : '') + '" style="--c:' + s.mark + ';left:' + pct(a) + ';width:calc(' + pct(b) + ' - ' + pct(a) + ')"></span>';
+      /* étapes : un losange, sauf trop près du précédent ou du début de la barre (moins d'un an et demi : illisible) */
+      var last = a, ev = i.events.map(function(e){ var x = yr(e.date); if (Math.abs(x - last) < 1.5) return ''; last = x; return '<span class="evd" style="left:' + pct(x) + '"></span>'; }).join('');
+      var period = fmt(i.start) + ' – ' + (i.end ? fmt(i.end) : (i.status === 'dev' ? T.dev : T.now));
+      return '<li class="row" data-n="' + n + '"><a class="lab" href="' + esc(href(i)) + '"><span class="dot ' + i.site + '" aria-hidden="true"></span><b>' + esc(tr(i.short)) + '</b>' +
+        '<span class="vh">, ' + esc(period) + ', ' + esc(tr(s.title)) + '</span><span class="y" aria-hidden="true">' + years(i) + '</span></a>' +
+        '<div class="track" aria-hidden="true">' + bar + ev + '</div></li>';
+    }).join('');
+    $('tl').innerHTML = '<div class="axis" aria-hidden="true"><div class="pad"></div><div class="scale">' + ticks + '</div></div>' + grid + '<ol class="rows">' + rows + '</ol>';
+    $('tl').__items = items;
+    $('tab').innerHTML = '<table><caption class="vh">' + esc(T.count(items.length, D.items.length)) + '</caption><thead><tr>' + T.cols.map(function(c){ return '<th scope="col">' + c + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      items.map(function(i){
+        var s = site(i.site);
+        return '<tr><th scope="row"><a href="' + esc(href(i)) + '">' + esc(tr(i.name)) + '</a></th><td><span class="sd dot ' + i.site + '" aria-hidden="true"></span>' + esc(tr(s.title)) + '</td>' +
+          '<td class="d">' + fmt(i.start) + ' ' + srcA(i.src) + '</td><td class="d">' + (i.end ? fmt(i.end) + ' ' + srcA(i.endSrc) : (i.status === 'dev' ? T.dev : T.now)) + '</td>' +
+          '<td>' + esc(i.agencies.map(agName).join(', ')) + '</td><td>' + esc(i.targets.map(function(t){ return tr(D.targets[t]); }).join(', ')) + '</td>' +
+          '<td>' + (i.events.length ? '<ul>' + i.events.map(function(e){ return '<li>' + fmt(e.date) + COLON() + esc(tr(e.label)) + ' ' + srcA(e.src) + '</li>'; }).join('') + '</ul>' : T.none) + '</td></tr>';
+      }).join('') + '</tbody></table>';
+  }
+  /* bulle d'information au survol ou au focus d'une ligne (les mêmes informations sont dans le tableau) */
+  function tip(row, x, y){
+    var t = $('tip'); if (!row){ t.hidden = true; return; }
+    var i = $('tl').__items[+row.getAttribute('data-n')], s = site(i.site), T = TX[L];
+    t.innerHTML = '<b>' + esc(tr(i.name)) + '</b>' + esc(tr(s.title)) + '<br>' + fmt(i.start) + ' – ' + (i.end ? fmt(i.end) : (i.status === 'dev' ? T.dev : T.now)) +
+      '<br>' + esc(tr(i.agency)) + (i.events.length ? '<ul>' + i.events.slice(0, 8).map(function(e){ return '<li>' + fmt(e.date) + COLON() + esc(tr(e.label)) + '</li>'; }).join('') + (i.events.length > 8 ? '<li>…</li>' : '') + '</ul>' : '');
+    t.hidden = false;
+    var w = t.offsetWidth, h = t.offsetHeight, X = Math.min(x + 14, innerWidth - w - 8), Y = y + 16 + h > innerHeight ? y - h - 12 : y + 16;
+    t.style.left = Math.max(8, X) + 'px'; t.style.top = Math.max(8, Y) + 'px';
+  }
+  var cur = null;
+  function hi(r){ if (cur) cur.classList.remove('on'); cur = r; if (r) r.classList.add('on'); }
+  $('tl').addEventListener('mousemove', function(e){ var r = e.target.closest && e.target.closest('.row'); hi(r); tip(r, e.clientX, e.clientY); });
+  $('tl').addEventListener('mouseleave', function(){ hi(null); tip(null); });
+  $('tl').addEventListener('focusin', function(e){ var r = e.target.closest('.row'); if (!r) return; var b = r.getBoundingClientRect(); hi(r); tip(r, b.left + 120, b.top); });
+  $('tl').addEventListener('focusout', function(){ hi(null); tip(null); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') tip(null); });
+  window.addEventListener('scroll', function(){ tip(null); }, { passive:true });
+  /* une ligne entière ouvre la fiche (la barre n'est pas un lien en double) */
+  $('tl').addEventListener('click', function(e){ if (e.target.closest('a')) return; var r = e.target.closest('.row'); if (r) location.href = r.querySelector('a').href; });
+
+  $('filters').addEventListener('change', function(e){
+    var t = e.target;
+    if (t.type === 'checkbox') S.sites[t.value] = t.checked;
+    else if (t.id === 'f-agency') S.agency = t.value; else if (t.id === 'f-target') S.target = t.value; else if (t.id === 'f-status') S.status = t.value; else if (t.id === 'f-order') S.order = t.value;
+    draw();
+  });
+  $('filters').addEventListener('submit', function(e){ e.preventDefault(); });
+  function view(v){ S.view = v; $('v-tl').setAttribute('aria-pressed', v === 'tl'); $('v-tab').setAttribute('aria-pressed', v === 'tab'); $('frise').hidden = v !== 'tl'; $('table').hidden = v !== 'tab'; }
+  $('v-tl').addEventListener('click', function(){ view('tl'); });
+  $('v-tab').addEventListener('click', function(){ view('tab'); });
+
+  document.addEventListener('parcours:lang', function(e){ L = e.detail; if (D){ controls(); draw(); } });
+  L = window.PARCOURS.lang();
+  fetch('../data/timeline.json').then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }).then(function(j){
+    D = j; Y1 = Math.max(Y1, TODAY.getFullYear() + 1); controls(); draw();
+  }).catch(function(){ $('tl').innerHTML = '<p class="err">' + TX[L].err + '</p>'; });
+})();
+</script>
+</body>
+</html>

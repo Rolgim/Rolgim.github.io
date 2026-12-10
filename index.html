@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Views from space</title>
-<meta name="description" content="Four interactive guides to the spacecraft that observe the Universe, the Solar System and the Earth, and to the launchers that carry them: 3D models, sourced fact sheets, instruments and real archive data. In English and French.">
+<meta name="description" content="Five interactive guides to the spacecraft that observe the Universe, the Solar System and the Earth, to the launchers that carry them and to crewed spaceflight: 3D models, sourced fact sheets, instruments and real archive data. In English and French.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#14171A">
 <link rel="alternate" hreflang="en" href="https://rolgim.github.io/#en">
@@ -94,6 +94,18 @@ h1{ font-weight:800; font-stretch:72%; font-size:clamp(40px, 7.4vw, 76px); line-
 .site.cs { --acc:var(--cs);  --on-acc:var(--on-cs); }
 
 /* ---------- ce qu'ils partagent ---------- */
+/* ---------- parcours pédagogique ---------- */
+section.learn{ margin:56px 0 0; padding:32px 0 0; border-top:1px solid var(--ink); }
+section.learn h2{ font-weight:800; font-stretch:78%; font-size:30px; margin:0 0 8px; }
+section.learn > p{ margin:0 0 18px; color:var(--ink-2); max-width:72ch; }
+.paths{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px; }
+.paths li{ background:var(--sheet); border:1px solid var(--rule); border-radius:6px; padding:18px 20px; position:relative; }
+.paths li:hover{ border-color:var(--rule-2); }
+.paths h3{ margin:0 0 6px; font-weight:800; font-stretch:80%; font-size:23px; }
+.paths h3 a{ text-decoration:none; }
+.paths h3 a::after{ content:""; position:absolute; inset:0; }
+.paths li:hover h3 a{ text-decoration:underline; }
+.paths p{ margin:0; color:var(--ink-2); font-size:15.5px; }
 section.common{ margin:64px 0 0; padding:32px 0 0; border-top:1px solid var(--ink); }
 section.common h2{ font-weight:800; font-stretch:78%; font-size:30px; margin:0 0 20px; }
 .rules{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:0 32px; }
@@ -107,7 +119,7 @@ footer a{ color:var(--ink-2); }
 @media (max-width:1100px){ .sites{ grid-template-columns:1fr 1fr; } }
 @media (max-width:980px){ .sites{ grid-template-columns:1fr 1fr; } .rules{ grid-template-columns:1fr 1fr; } }
 @media (max-width:640px){
-  .sites, .rules{ grid-template-columns:1fr; }
+  .sites, .rules, .paths{ grid-template-columns:1fr; }
   .intro{ padding:36px 0 28px; }
   .mark span{ display:none; }
 }
@@ -128,7 +140,7 @@ footer a{ color:var(--ink-2); }
 
 <main>
   <div class="intro">
-    <p class="kicker" data-t="kicker">Four interactive guides</p>
+    <p class="kicker" data-t="kicker">Five interactive guides</p>
     <h1 data-t="h1">Views from space</h1>
     <p class="lede" data-t="lede">The spacecraft that look outwards at the Universe, across at the planets, and back down at the Earth, and the launchers that carry them up there. Each one in 3D, with a sourced fact sheet, its instruments and real data from the public archives.</p>
   </div>
@@ -284,6 +296,15 @@ footer a{ color:var(--ink-2); }
     </li>
   </ul>
 
+  <section class="learn" aria-labelledby="h-learn">
+    <h2 id="h-learn" data-t="learn">Learning path</h2>
+    <p data-t="learn-p">For the classroom, a timeline and five sheets that draw on the five sites, from lower to upper secondary school.</p>
+    <ul class="paths">
+      <li><h3><a href="parcours/frise.html" data-href="parcours/frise.html#{l}" data-t="tl-name">Timeline of the five sites</a></h3><p data-t="tl-desc">Every spacecraft and launcher of the five sites from Sputnik 1 to today, filterable by site, agency, target and status; each name opens its sourced fact sheet.</p></li>
+      <li><h3><a href="parcours/" data-href="parcours/#{l}" data-t="fi-name">Classroom sheets</a></h3><p data-t="fi-desc">Five printable sheets: light and telescopes, orbits, watching the Earth, exploring Mars, getting to space. Each with a path through the sites, questions and answers for the teacher.</p></li>
+    </ul>
+  </section>
+
   <section class="common" aria-labelledby="h-common">
     <h2 id="h-common" data-t="common">What the five sites share</h2>
     <ul class="rules">
@@ -307,7 +328,7 @@ footer a{ color:var(--ink-2); }
 /* Textes français. Le HTML porte l'anglais (langue par défaut des trois sites). */
 var FR = {
   'skip':'Aller aux cinq sites', 'brand':'Regards depuis l’espace',
-  'kicker':'Quatre guides interactifs', 'h1':'Regards depuis l’espace',
+  'kicker':'Cinq guides interactifs', 'h1':'Regards depuis l’espace',
   'lede':'Les engins spatiaux qui regardent l’Univers, qui vont voir les planètes, et qui se retournent vers la Terre, et les lanceurs qui les y emmènent. Chacun en 3D, avec sa fiche sourcée, ses instruments et de vraies données tirées des archives publiques.',
   'obs-dir':'Vers l’Univers', 'obs-name':'Observatoires en orbite', 'obs-alt':'Observatories in orbit',
   'obs-desc':'Les télescopes spatiaux, de Hubble, Compton et Chandra à Webb, Euclid et Roman : pièces cliquables, vues éclatées, déploiements, comparaison à l’échelle, instruments et archives.',
@@ -325,6 +346,9 @@ var FR = {
   'cs-desc':'Les vaisseaux et les stations qui emmènent des astronautes, de Vostok et Apollo à Crew Dragon et Orion : maquettes 3D module par module, l’ISS assemblée année par année et sa position en ce moment, et les vols d’Apollo 11 et d’Artemis II étape par étape.',
   'cs-count':'vaisseaux et stations', 'cs-code':'Code source',
   'open':'Ouvrir le site',
+  'learn':'Parcours pédagogique', 'learn-p':'Pour la classe, une frise et cinq fiches qui s’appuient sur les cinq sites, du collège au lycée.',
+  'tl-name':'Frise des cinq sites', 'tl-desc':'Tous les engins et lanceurs des cinq sites, de Spoutnik 1 à aujourd’hui, filtrables par site, agence, cible et état ; chaque nom ouvre sa fiche sourcée.',
+  'fi-name':'Fiches pour la classe', 'fi-desc':'Cinq fiches imprimables : la lumière et les télescopes, les orbites, observer la Terre, explorer Mars, aller dans l’espace. Chacune avec un parcours dans les sites, des questions et les réponses pour l’enseignant.',
   'common':'Ce que les cinq sites partagent',
   'r1-h':'Tout est sourcé', 'r1-p':'Chaque chiffre d’une fiche renvoie à la page d’où il vient : agence spatiale, équipe de la mission ou archive.',
   'r2-h':'Les approximations sont signalées', 'r2-p':'Quand un dessin, une orbite ou une orientation est schématique plutôt que mesuré, le site le dit à côté.',
@@ -340,9 +364,9 @@ var FR = {
   for (var i = 0; i < nodes.length; i++) EN[nodes[i].getAttribute('data-t')] = nodes[i].textContent;
   var A11Y = {
     en:{ title:'Views from space', lang:['FR','Lire en français','fr'], dark:'Dark theme', light:'Light theme', code:' source code on GitHub',
-         desc:'Four interactive guides to the spacecraft that observe the Universe, the Solar System and the Earth, and to the launchers that carry them: 3D models, sourced fact sheets, instruments and real archive data. In English and French.' },
+         desc:'Five interactive guides to the spacecraft that observe the Universe, the Solar System and the Earth, to the launchers that carry them and to crewed spaceflight: 3D models, sourced fact sheets, instruments and real archive data. In English and French.' },
     fr:{ title:'Regards depuis l’espace', lang:['EN','Read in English','en'], dark:'Thème sombre', light:'Thème clair', code:' : code source sur GitHub',
-         desc:'Quatre guides interactifs des engins spatiaux qui observent l’Univers, le Système solaire et la Terre, et des lanceurs qui les emmènent : maquettes 3D, fiches sourcées, instruments et vraies données d’archive. En français et en anglais.' }
+         desc:'Cinq guides interactifs des engins spatiaux qui observent l’Univers, le Système solaire et la Terre, des lanceurs qui les emmènent et des vols habités : maquettes 3D, fiches sourcées, instruments et vraies données d’archive. En français et en anglais.' }
   };
   function dark(){ var a = d.getAttribute('data-theme'); return a ? a === 'dark' : !!(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches); }
   function apply(){

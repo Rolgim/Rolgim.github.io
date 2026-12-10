@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-12-10",
  "items": [
   {
    "kind": "police",
@@ -37,6 +37,45 @@
    "credit": "Rolgim",
    "fetched": "2026-11-25",
    "transform": "schémas sans échelle (voir CREDITS.md)",
+   "status": "ok"
+  },
+  {
+   "kind": "données",
+   "file": "data/timeline.json",
+   "title": "Frise des cinq sites",
+   "source": "registres des cinq sites (data/timeline.json de chaque site)",
+   "page": "https://rolgim.github.io/parcours/frise.html",
+   "license": "faits sourcés ; mise en forme sous Apache 2.0",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "credit": "sources citées entrée par entrée (src, endSrc, events[].src)",
+   "fetched": "2026-12-10",
+   "transform": "réunion des cinq fichiers par tools/timeline.js",
+   "status": "ok"
+  },
+  {
+   "kind": "source",
+   "file": "data/timeline.json (epoch)",
+   "title": "Sputnik 1 (1957-001B)",
+   "source": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1957-001B",
+   "page": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1957-001B",
+   "license": "fait cité avec sa source",
+   "license_url": "",
+   "credit": "NASA NSSDCA",
+   "fetched": "2026-12-10",
+   "transform": "date de lancement seulement",
+   "status": "ok"
+  },
+  {
+   "kind": "texte propre",
+   "file": "parcours/*.html",
+   "title": "Fiches pour la classe",
+   "source": "tools/fiches/contenu.py",
+   "page": "https://rolgim.github.io/parcours/",
+   "license": "Apache 2.0",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "credit": "Rolgim",
+   "fetched": "2026-12-10",
+   "transform": "aucune ; chiffres repris des fiches sourcées des sites",
    "status": "ok"
   }
  ]

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Classroom sheets</title>
+<meta name="description" content="Five classroom sheets, for 11 to 18 year olds, that take pupils through the five sites: light and telescopes, orbits, watching the Earth, exploring a planet, getting to space.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#14171A">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>
+(function(){
+  var d = document.documentElement, t, l;
+  try { t = localStorage.getItem('home-theme'); } catch(e){}
+  if (t === 'dark' || t === 'light') d.setAttribute('data-theme', t);
+  var m = /^#(en|fr)\b/.exec(location.hash || ''); l = m && m[1];
+  if (!l) try { l = localStorage.getItem('home-lang'); } catch(e){}
+  d.lang = (l === 'fr') ? 'fr' : 'en';
+})();
+</script>
+<link rel="stylesheet" href="parcours.css">
+</head>
+<body data-title-en="Classroom sheets" data-title-fr="Fiches pour la classe"
+  data-desc-en="Five classroom sheets, for 11 to 18 year olds, that take pupils through the five sites: light and telescopes, orbits, watching the Earth, exploring a planet, getting to space."
+  data-desc-fr="Cinq fiches pour la classe, du collège au lycée, qui font parcourir les cinq sites : la lumière et les télescopes, les orbites, observer la Terre, explorer une planète, aller dans l’espace.">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="fr">Aller au contenu</span></a>
+<header class="top">
+  <a class="mark" href="../" data-href="../#{l}">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#14171A"/><circle cx="20" cy="20" r="7" fill="#FFD21F"/><circle cx="44" cy="20" r="7" fill="#2F6FE4"/><circle cx="20" cy="44" r="7" fill="#2FA872"/><circle cx="44" cy="44" r="7" fill="#FF7A2F"/></svg>
+    <span><span data-l="en">Views from space</span><span data-l="fr">Regards depuis l’espace</span></span>
+  </a>
+  <nav class="crumbs" aria-label="Parcours">
+    <a href="frise.html" data-href="frise.html#{l}"><span data-l="en">Timeline</span><span data-l="fr">Frise</span></a>
+    <a href="./" data-href="./#{l}" aria-current="page"><span data-l="en">Classroom sheets</span><span data-l="fr">Fiches pour la classe</span></a>
+  </nav>
+  <div class="tools">
+    <button type="button" id="b-lang" lang="fr" aria-label="Lire en français">FR</button>
+    <button type="button" id="b-theme" aria-label="Dark theme"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 1.5v10a5 5 0 0 1 0-10z" fill="currentColor"/></svg></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"><div class="intro">
+<p class="kicker"><span data-l="en">Learning path</span><span data-l="fr">Parcours pédagogique</span></p><h1><span data-l="en">Classroom sheets</span><span data-l="fr">Fiches pour la classe</span></h1>
+<p class="lede" data-l="en">Five sheets, one per theme, for French lower and upper secondary school (cycle 4, “seconde”, “enseignement scientifique”). Each one gives an objective, a path through the sites, three to five questions with answers for the teacher, and its sources. They print on A4.</p>
+<p class="lede" data-l="fr">Cinq fiches, une par thème, pour le collège (cycle 4) et le lycée (seconde, enseignement scientifique de première et de terminale). Chacune donne un objectif, un parcours dans les sites, trois à cinq questions avec leurs réponses pour l’enseignant, et ses sources. Elles s’impriment sur A4.</p>
+</div>
+<p class="draft" id="draft"><span data-l="en">Working version: these sheets have not yet been reviewed by a teacher.</span><span data-l="fr">Version de travail : ces fiches n’ont pas encore été relues par un enseignant.</span></p>
+<h2><span data-l="en">The five sheets</span><span data-l="fr">Les cinq fiches</span></h2><ul class="cards">
+<li class="card"><p class="meta"><span data-l="en">Sheet 1 · ages 13 to 17 · 1 to 1.5 hours</span><span data-l="fr">Fiche 1 · cycle 4, seconde, première · 1 h à 1 h 30</span></p><h3><a href="lumiere.html" data-href="lumiere.html#{l}"><span data-l="en">Light and space telescopes</span><span data-l="fr">La lumière et les télescopes spatiaux</span></a></h3><p data-l="en">Understand that a telescope sees only part of the light, and why we send telescopes into space: the atmosphere stops much of the radiation coming from the sky.</p><p data-l="fr">Comprendre qu’un télescope ne voit qu’une partie de la lumière, et pourquoi on en envoie dans l’espace : l’atmosphère arrête une grande partie du rayonnement venu du ciel.</p><span class="dots"><span class="dot obs" aria-hidden="true"></span></span></li>
+<li class="card"><p class="meta"><span data-l="en">Sheet 2 · ages 13 to 16 · 1 hour</span><span data-l="fr">Fiche 2 · cycle 4, seconde · 1 h</span></p><h3><a href="orbites.html" data-href="orbites.html#{l}"><span data-l="en">Orbits</span><span data-l="fr">Les orbites</span></a></h3><p data-l="en">Compare satellite orbits: low, sun-synchronous, geostationary, around a Lagrange point. Link the altitude to the period and to what the satellite is for.</p><p data-l="fr">Comparer les orbites des satellites : basse, héliosynchrone, géostationnaire, autour d’un point de Lagrange. Relier l’altitude à la période et à l’usage du satellite.</p><span class="dots"><span class="dot eo" aria-hidden="true"></span><span class="dot cs" aria-hidden="true"></span><span class="dot obs" aria-hidden="true"></span></span></li>
+<li class="card"><p class="meta"><span data-l="en">Sheet 3 · ages 16 to 18 · 1.5 hours</span><span data-l="fr">Fiche 3 · première, terminale · 1 h 30</span></p><h3><a href="terre.html" data-href="terre.html#{l}"><span data-l="en">Watching the Earth from space</span><span data-l="fr">Observer la Terre depuis l’espace</span></a></h3><p data-l="en">Find out what satellites measure about the climate (sea level, ice, CO₂, water) and why we need series of measurements over decades.</p><p data-l="fr">Découvrir ce que les satellites mesurent du climat (niveau des océans, glaces, CO₂, eau) et pourquoi il faut des séries de mesures sur des décennies.</p><span class="dots"><span class="dot eo" aria-hidden="true"></span></span></li>
+<li class="card"><p class="meta"><span data-l="en">Sheet 4 · ages 13 to 17 · 1 hour</span><span data-l="fr">Fiche 4 · cycle 4, seconde, première · 1 h</span></p><h3><a href="planete.html" data-href="planete.html#{l}"><span data-l="en">Exploring a planet: Mars</span><span data-l="fr">Explorer une planète : Mars</span></a></h3><p data-l="en">Follow fifty years of exploring Mars from orbit, and understand what each instrument adds: photographs, relief, minerals, water hidden below the surface.</p><p data-l="fr">Suivre cinquante ans d’exploration de Mars depuis l’orbite, et comprendre ce que chaque instrument apporte : photographies, relief, minéraux, eau cachée sous la surface.</p><span class="dots"><span class="dot sse" aria-hidden="true"></span></span></li>
+<li class="card"><p class="meta"><span data-l="en">Sheet 5 · ages 13 to 16 · 1 hour</span><span data-l="fr">Fiche 5 · cycle 4, seconde · 1 h</span></p><h3><a href="espace.html" data-href="espace.html#{l}"><span data-l="en">Getting to space</span><span data-l="fr">Aller dans l’espace</span></a></h3><p data-l="en">Understand why a rocket is so big for so small a payload, why it has stages, and follow a crewed flight, from Apollo 11 to the ISS.</p><p data-l="fr">Comprendre pourquoi une fusée est si grosse pour une charge si petite, pourquoi elle a des étages, et suivre un vol habité, d’Apollo 11 à l’ISS.</p><span class="dots"><span class="dot ln" aria-hidden="true"></span><span class="dot cs" aria-hidden="true"></span></span></li>
+</ul>
+<h2><span data-l="en">And to place them in time</span><span data-l="fr">Et pour situer les engins dans le temps</span></h2>
+<p><span data-l="en">The <a href="frise.html" data-href="frise.html#{l}">timeline of the five sites</a> places every spacecraft from 1957 to today; several questions in the sheets use it.</span><span data-l="fr">La <a href="frise.html" data-href="frise.html#{l}">frise des cinq sites</a> place tous les engins de 1957 à aujourd’hui ; plusieurs questions des fiches s’y appuient.</span></p>
+<h2><span data-l="en">How the sheets are made</span><span data-l="fr">Comment les fiches sont faites</span></h2>
+<p data-l="en">Every figure in a sheet comes from a page of one of the sites, where it is sourced; the sheet links to that page. General physics (why the atmosphere blocks X-rays, for instance) cites its own source at the bottom of the sheet. The answers are written for the teacher and can be printed on a separate page.</p>
+<p data-l="fr">Chaque chiffre d’une fiche vient d’une page d’un des sites, où il est sourcé ; la fiche renvoie à cette page. La physique générale (pourquoi l’atmosphère arrête les rayons X, par exemple) cite sa propre source en bas de fiche. Les réponses sont écrites pour l’enseignant et peuvent s’imprimer sur une page à part.</p>
+</main>
+<footer>
+  <span data-l="en">A personal, non-commercial project.</span><span data-l="fr">Un projet personnel, non commercial.</span>
+  <a href="https://github.com/Rolgim/rolgim.github.io/tree/main/parcours"><span data-l="en">Source of these sheets</span><span data-l="fr">Code source des fiches</span></a>
+  <a href="https://github.com/Rolgim/rolgim.github.io/blob/main/CREDITS.md"><span data-l="en">Credits and licences</span><span data-l="fr">Crédits et licences</span></a>
+</footer>
+<script src="parcours.js"></script>
+</body>
+</html>

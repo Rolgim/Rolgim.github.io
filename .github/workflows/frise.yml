@@ -1,0 +1,34 @@
+name: Frise
+# Chaque semaine : réunit les data/timeline.json publiés par les cinq sites (node tools/timeline.js) en un seul data/timeline.json,
+# lu par parcours/frise.html. Vérifie la page dans un vrai navigateur avant de commiter ; un site injoignable garde ses entrées
+# de la semaine précédente. Le commit relance la publication (workflow « Site (GitHub Pages) »).
+on:
+  schedule:
+    - cron: '30 5 * * 2'   # chaque mardi, 6 h 30 ou 7 h 30 à Paris (après la mise à jour du lundi des sites), hors des heures sans commit
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: frise, cancel-in-progress: true }
+jobs:
+  frise:
+    runs-on: ubuntu-24.04   # Playwright 1.56 ne gère pas encore ubuntu-latest (26.04)
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Réunir les frises des cinq sites
+        run: node tools/timeline.js
+      - name: Vérifier les pages avant de commiter
+        run: |
+          git diff --quiet -- data/timeline.json && echo "Rien de nouveau" && exit 0
+          npm install --no-save playwright@1.56.0 axe-core@4.10.2 && npx playwright install --with-deps chromium
+          node tools/check.js
+      - name: Commiter la frise
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/timeline.json
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Frise : mise à jour hebdomadaire"
+          git pull --rebase origin main
+          git push
