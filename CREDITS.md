@@ -20,7 +20,9 @@ Couverts par la licence Apache 2.0 du dépôt. Ce sont des dessins vectoriels (S
 | Illustration « Observatoires en orbite » | un miroir segmenté hexagonal sur un pare-soleil, évoquant le télescope Webb | schéma, sans échelle ni nombre réel de segments |
 | Illustration « Explorateurs du Système solaire » | le Soleil, des orbites de planètes et une sonde en orbite autour de Mars | schéma, sans échelle ni positions réelles |
 | Illustration « Observateurs de la Terre » | la Terre, deux orbites inclinées et un satellite | schéma : continents stylisés, orbites sans échelle |
-| Icône `favicon.svg` | trois points aux couleurs de surlignage des trois sites | — |
+| Illustration « Lanceurs » | une fusée à deux propulseurs d'appoint sur son pas de tir | schéma, ne représente aucun lanceur précis |
+| Illustration « Vols habités » | une station à panneaux solaires et un vaisseau amarré | schéma, sans échelle ; ne représente aucune station précise |
+| Icône `favicon.svg` et logo de l'en-tête | cinq points aux couleurs de surlignage des cinq sites | — |
 
 ## Parcours pédagogique (`parcours/`)
 
