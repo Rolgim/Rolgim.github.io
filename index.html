@@ -60,9 +60,17 @@ main{ max-width:1180px; margin:0 auto; padding:0 var(--gr) 0 var(--gl); }
 .kicker{ font-family:var(--f-code); font-size:12.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--mute); margin:0 0 14px; }
 h1{ font-weight:800; font-stretch:72%; font-size:clamp(40px, 7.4vw, 76px); line-height:.98; letter-spacing:-.5px; margin:0 0 20px; }
 .lede{ font-size:clamp(17px, 2.1vw, 20px); color:var(--ink-2); margin:0; max-width:62ch; }
+.jump{ display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 0; }
+.jump a{ display:inline-flex; align-items:center; min-height:40px; padding:6px 14px; border:1px solid var(--rule-2); border-radius:999px; font-size:14.5px; font-weight:600; text-decoration:none; background:var(--sheet); }
+.jump a:hover{ border-color:var(--ink); }
+.jump a::before{ content:"→"; margin-right:7px; color:var(--mute); }
 
 /* ---------- les cinq sites ---------- */
-.sites{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:20px; }
+.sites{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(6, minmax(0,1fr)); gap:20px; }
+/* trois regards (Univers, planètes, Terre) sur une ligne, puis lanceurs et vols habités en deux cartes larges : plus de carte orpheline */
+.sites > li{ grid-column:span 2; }
+.sites > li.ln, .sites > li.cs{ grid-column:span 3; flex-direction:row; }
+.site.ln .port, .site.cs .port{ flex:0 0 42%; aspect-ratio:auto; min-height:100%; border-bottom:0; border-right:4px solid var(--acc); }
 .site{ display:flex; flex-direction:column; background:var(--sheet); border:1px solid var(--rule); border-radius:6px; overflow:hidden; position:relative; }
 .site .port{ display:block; background:#000; aspect-ratio:16/10; border-bottom:4px solid var(--acc); }
 .site .port svg{ display:block; width:100%; height:100%; }
@@ -116,10 +124,17 @@ section.common h2{ font-weight:800; font-stretch:78%; font-size:30px; margin:0 0
 footer{ max-width:1180px; margin:56px auto 0; padding:20px var(--gr) 32px var(--gl); border-top:1px solid var(--rule); font-size:13.5px; color:var(--mute); display:flex; flex-wrap:wrap; gap:8px 24px; }
 footer a{ color:var(--ink-2); }
 
-@media (max-width:1100px){ .sites{ grid-template-columns:1fr 1fr; } }
-@media (max-width:980px){ .sites{ grid-template-columns:1fr 1fr; } .rules{ grid-template-columns:1fr 1fr; } }
+/* entre tablette et petit bureau : une carte par ligne, image à gauche */
+@media (max-width:1100px){
+  .sites{ grid-template-columns:1fr; }
+  .sites > li, .sites > li.ln, .sites > li.cs{ grid-column:auto; flex-direction:row; }
+  .site .port, .site.ln .port, .site.cs .port{ flex:0 0 38%; aspect-ratio:auto; min-height:100%; border-bottom:0; border-right:4px solid var(--acc); }
+}
+@media (max-width:980px){ .rules{ grid-template-columns:1fr 1fr; } }
 @media (max-width:640px){
   .sites, .rules, .paths{ grid-template-columns:1fr; }
+  .sites > li, .sites > li.ln, .sites > li.cs{ flex-direction:column; }
+  .site .port, .site.ln .port, .site.cs .port{ flex:none; aspect-ratio:16/8; min-height:0; border-right:0; border-bottom:4px solid var(--acc); }
   .intro{ padding:36px 0 28px; }
   .mark span{ display:none; }
 }
@@ -129,7 +144,7 @@ footer a{ color:var(--ink-2); }
 <a class="skip" href="#sites" data-t="skip">Skip to the five sites</a>
 <header>
   <a class="mark" href="#" aria-label="Views from space">
-    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#14171A"/><circle cx="20" cy="20" r="7" fill="#FFD21F"/><circle cx="44" cy="20" r="7" fill="#2F6FE4"/><circle cx="20" cy="44" r="7" fill="#2FA872"/><circle cx="44" cy="44" r="7" fill="#FF7A2F"/></svg>
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#14171A"/><circle cx="18" cy="18" r="7" fill="#FFD21F"/><circle cx="46" cy="18" r="7" fill="#2F6FE4"/><circle cx="18" cy="46" r="7" fill="#2FA872"/><circle cx="46" cy="46" r="7" fill="#FF7A2F"/><circle cx="32" cy="32" r="7" fill="#9B6BFF"/></svg>
     <span data-t="brand">Views from space</span>
   </a>
   <div class="tools">
@@ -142,7 +157,12 @@ footer a{ color:var(--ink-2); }
   <div class="intro">
     <p class="kicker" data-t="kicker">Five interactive guides</p>
     <h1 data-t="h1">Views from space</h1>
-    <p class="lede" data-t="lede">The spacecraft that look outwards at the Universe, across at the planets, and back down at the Earth, and the launchers that carry them up there. Each one in 3D, with a sourced fact sheet, its instruments and real data from the public archives.</p>
+    <p class="lede" data-t="lede">The spacecraft that look outwards at the Universe, across at the planets, and back down at the Earth, the launchers that carry them up there, and the crews who travel with them. Each one in 3D, with a sourced fact sheet, its instruments and real data from the public archives.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#sites" data-t="jump-sites">The five sites</a>
+      <a href="parcours/frise.html" data-href="parcours/frise.html#{l}" data-t="jump-tl">Timeline of the five sites</a>
+      <a href="parcours/" data-href="parcours/#{l}" data-t="jump-fi">Classroom sheets</a>
+    </nav>
   </div>
 
   <ul class="sites" id="sites">
@@ -328,8 +348,8 @@ footer a{ color:var(--ink-2); }
 /* Textes français. Le HTML porte l'anglais (langue par défaut des trois sites). */
 var FR = {
   'skip':'Aller aux cinq sites', 'brand':'Regards depuis l’espace',
-  'kicker':'Cinq guides interactifs', 'h1':'Regards depuis l’espace',
-  'lede':'Les engins spatiaux qui regardent l’Univers, qui vont voir les planètes, et qui se retournent vers la Terre, et les lanceurs qui les y emmènent. Chacun en 3D, avec sa fiche sourcée, ses instruments et de vraies données tirées des archives publiques.',
+  'kicker':'Cinq guides interactifs', 'jump-sites':'Les cinq sites', 'jump-tl':'Frise des cinq sites', 'jump-fi':'Fiches pour la classe', 'h1':'Regards depuis l’espace',
+  'lede':'Les engins spatiaux qui regardent l’Univers, qui vont voir les planètes, et qui se retournent vers la Terre, les lanceurs qui les y emmènent et les équipages qui font le voyage. Chacun en 3D, avec sa fiche sourcée, ses instruments et de vraies données tirées des archives publiques.',
   'obs-dir':'Vers l’Univers', 'obs-name':'Observatoires en orbite', 'obs-alt':'Observatories in orbit',
   'obs-desc':'Les télescopes spatiaux, de Hubble, Compton et Chandra à Webb, Euclid et Roman : pièces cliquables, vues éclatées, déploiements, comparaison à l’échelle, instruments et archives.',
   'obs-count':'observatoires spatiaux', 'obs-code':'Code source',
@@ -374,6 +394,7 @@ var FR = {
     d.lang = L; document.title = a.title;
     document.querySelector('meta[name="description"]').setAttribute('content', a.desc);
     document.querySelector('.mark').setAttribute('aria-label', a.title);
+    document.querySelector('.jump').setAttribute('aria-label', L === 'fr' ? 'Sur cette page' : 'On this page');
     for (var i = 0; i < nodes.length; i++){
       var n = nodes[i], k = n.getAttribute('data-t');
       if (T[k] != null) n.textContent = T[k];
@@ -402,6 +423,12 @@ var FR = {
   });
   window.addEventListener('hashchange', function(){ var m = /^#(en|fr)\b/.exec(location.hash); if (m && m[1] !== L){ L = m[1]; apply(); } });
   apply();
+  /* Les nombres écrits dans la page sont ceux du 10/12/2026 ; data/timeline.json, refait chaque semaine
+     depuis les cinq sites publiés (workflow « Frise »), donne le compte du moment. */
+  if (window.fetch) fetch('data/timeline.json').then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+    if (!j || !j.sites) return;
+    j.sites.forEach(function(x){ var b = document.querySelector('.site.' + x.key + ' .count b'); if (b && x.count > 0) b.textContent = x.count; });
+  }).catch(function(){});
 })();
 </script>
 </body>
