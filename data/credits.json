@@ -53,6 +53,19 @@
    "status": "ok"
   },
   {
+   "kind": "dessin propre",
+   "file": "parcours/flags.js",
+   "title": "Drapeaux de la frise",
+   "source": "drapeaux nationaux et drapeau européen, redessinés en SVG simplifié",
+   "page": "https://rolgim.github.io/parcours/frise.html",
+   "license": "drapeaux : domaine public ; dessins sous Apache 2.0",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "credit": "Rolgim",
+   "fetched": "2026-12-16",
+   "transform": "aucune",
+   "status": "ok"
+  },
+  {
    "kind": "source",
    "file": "data/timeline.json (epoch)",
    "title": "Sputnik 1 (1957-001B)",

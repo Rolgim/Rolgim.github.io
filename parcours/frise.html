@@ -53,6 +53,10 @@
 .row .lab{ width:var(--lab); flex:none; display:flex; align-items:center; gap:8px; padding:2px 10px 2px 0; font-size:14px; line-height:1.2; text-decoration:none; min-height:24px; }
 .row .lab:hover b{ text-decoration:underline; }
 .row .lab b{ font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.fls{ display:inline-flex; gap:3px; flex:none; vertical-align:-1px; }
+.fl{ display:block; width:18px; height:12px; border-radius:1.5px; box-shadow:0 0 0 1px var(--rule-2); }
+th .fls{ margin-left:8px; }
+.tip .fls{ margin-left:4px; }
 .row .lab .y{ font-family:var(--f-code); font-size:12px; color:var(--mute); margin-left:auto; flex:none; }
 .track{ position:relative; flex:1; height:22px; margin-right:12px; }
 .bar{ position:absolute; top:6px; height:11px; min-width:4px; border-radius:2px; background:var(--c); box-shadow:inset 0 0 0 1px rgba(0,0,0,.6); }
@@ -75,7 +79,7 @@ td.d{ white-space:nowrap; font-family:var(--f-code); font-size:13px; }
 td ul{ margin:0; padding-left:16px; }
 td .sd{ display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; box-shadow:0 0 0 1px var(--rule-2); vertical-align:-1px; }
 .err{ padding:16px; border:1px solid var(--rule-2); border-radius:6px; }
-@media (max-width:760px){ .tl{ --lab:132px; } .row .lab .y{ display:none; } .row .lab{ font-size:13px; } .axis .scale span{ font-size:11px; } }
+@media (max-width:760px){ .tl{ --lab:132px; } .row .lab .fl:nth-child(n+3){ display:none; } .row .lab .y{ display:none; } .row .lab{ font-size:13px; } .axis .scale span{ font-size:11px; } }
 @media print{ .filters, .views{ display:none; } .tip{ display:none !important; } }
 </style>
 </head>
@@ -146,6 +150,7 @@ td .sd{ display:inline-block; width:10px; height:10px; border-radius:50%; margin
 <div class="tip" id="tip" hidden aria-hidden="true"></div>
 
 <script src="parcours.js"></script>
+<script src="flags.js"></script>
 <script>
 /* Frise : lit ../data/timeline.json (assemblé par tools/timeline.js), filtre et dessine. Aucune autre donnée n'est chargée. */
 (function(){
@@ -172,6 +177,8 @@ td .sd{ display:inline-block; width:10px; height:10px; border-radius:50%; margin
   function site(k){ for (var i = 0; i < D.sites.length; i++) if (D.sites[i].key === k) return D.sites[i]; }
   function href(it){ var s = site(it.site); return s.url + '#' + L + '-' + it.route; }
   function srcA(s){ s = tr(s); return s && s.u ? '<a href="' + esc(s.u) + '" title="' + esc((s.p ? s.p + ' : ' : '') + s.t) + '">' + TX[L].src + '</a>' : ''; }
+  function flags(i){ return '<span class="fls">' + FLAGS.of(i).map(FLAGS.svg).join('') + '</span>'; }
+  function lands(i){ return FLAGS.of(i).map(function(c){ return FLAGS.name(c, L); }).join(', '); }
   function agName(k){ return tr(D.agencies[k] != null ? D.agencies[k] : k); }
   function opts(sel, list, val){ sel.innerHTML = list.map(function(o){ return '<option value="' + esc(o[0]) + '"' + (o[0] === val ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join(''); }
 
@@ -207,8 +214,8 @@ td .sd{ display:inline-block; width:10px; height:10px; border-radius:50%; margin
       /* étapes : un losange, sauf trop près du précédent ou du début de la barre (moins d'un an et demi : illisible) */
       var last = a, ev = i.events.map(function(e){ var x = yr(e.date); if (Math.abs(x - last) < 1.5) return ''; last = x; return '<span class="evd" style="left:' + pct(x) + '"></span>'; }).join('');
       var period = fmt(i.start) + ' – ' + (i.end ? fmt(i.end) : (i.status === 'dev' ? T.dev : T.now));
-      return '<li class="row" data-n="' + n + '"><a class="lab" href="' + esc(href(i)) + '"><span class="dot ' + i.site + '" aria-hidden="true"></span><b>' + esc(tr(i.short)) + '</b>' +
-        '<span class="vh">, ' + esc(period) + ', ' + esc(tr(s.title)) + '</span><span class="y" aria-hidden="true">' + years(i) + '</span></a>' +
+      return '<li class="row" data-n="' + n + '"><a class="lab" href="' + esc(href(i)) + '"><span class="dot ' + i.site + '" aria-hidden="true"></span><b>' + esc(tr(i.short)) + '</b>' + flags(i) +
+        '<span class="vh">, ' + esc(lands(i)) + ', ' + esc(period) + ', ' + esc(tr(s.title)) + '</span><span class="y" aria-hidden="true">' + years(i) + '</span></a>' +
         '<div class="track" aria-hidden="true">' + bar + ev + '</div></li>';
     }).join('');
     $('tl').innerHTML = '<div class="axis" aria-hidden="true"><div class="pad"></div><div class="scale">' + ticks + '</div></div>' + grid + '<ol class="rows">' + rows + '</ol>';
@@ -216,7 +223,7 @@ td .sd{ display:inline-block; width:10px; height:10px; border-radius:50%; margin
     $('tab').innerHTML = '<table><caption class="vh">' + esc(T.count(items.length, D.items.length)) + '</caption><thead><tr>' + T.cols.map(function(c){ return '<th scope="col">' + c + '</th>'; }).join('') + '</tr></thead><tbody>' +
       items.map(function(i){
         var s = site(i.site);
-        return '<tr><th scope="row"><a href="' + esc(href(i)) + '">' + esc(tr(i.name)) + '</a></th><td><span class="sd dot ' + i.site + '" aria-hidden="true"></span>' + esc(tr(s.title)) + '</td>' +
+        return '<tr><th scope="row"><a href="' + esc(href(i)) + '">' + esc(tr(i.name)) + '</a>' + flags(i) + '</th><td><span class="sd dot ' + i.site + '" aria-hidden="true"></span>' + esc(tr(s.title)) + '</td>' +
           '<td class="d">' + fmt(i.start) + ' ' + srcA(i.src) + '</td><td class="d">' + (i.end ? fmt(i.end) + ' ' + srcA(i.endSrc) : (i.status === 'dev' ? T.dev : T.now)) + '</td>' +
           '<td>' + esc(i.agencies.map(agName).join(', ')) + '</td><td>' + esc(i.targets.map(function(t){ return tr(D.targets[t]); }).join(', ')) + '</td>' +
           '<td>' + (i.events.length ? '<ul>' + i.events.map(function(e){ return '<li>' + fmt(e.date) + COLON() + esc(tr(e.label)) + ' ' + srcA(e.src) + '</li>'; }).join('') + '</ul>' : T.none) + '</td></tr>';
@@ -226,7 +233,7 @@ td .sd{ display:inline-block; width:10px; height:10px; border-radius:50%; margin
   function tip(row, x, y){
     var t = $('tip'); if (!row){ t.hidden = true; return; }
     var i = $('tl').__items[+row.getAttribute('data-n')], s = site(i.site), T = TX[L];
-    t.innerHTML = '<b>' + esc(tr(i.name)) + '</b>' + esc(tr(s.title)) + '<br>' + fmt(i.start) + ' – ' + (i.end ? fmt(i.end) : (i.status === 'dev' ? T.dev : T.now)) +
+    t.innerHTML = '<b>' + esc(tr(i.name)) + ' ' + flags(i) + '</b>' + esc(tr(s.title)) + '<br>' + fmt(i.start) + ' – ' + (i.end ? fmt(i.end) : (i.status === 'dev' ? T.dev : T.now)) +
       '<br>' + esc(tr(i.agency)) + (i.events.length ? '<ul>' + i.events.slice(0, 8).map(function(e){ return '<li>' + fmt(e.date) + COLON() + esc(tr(e.label)) + '</li>'; }).join('') + (i.events.length > 8 ? '<li>…</li>' : '') + '</ul>' : '');
     t.hidden = false;
     var w = t.offsetWidth, h = t.offsetHeight, X = Math.min(x + 14, innerWidth - w - 8), Y = y + 16 + h > innerHeight ? y - h - 12 : y + 16;
