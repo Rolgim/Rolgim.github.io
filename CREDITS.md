@@ -26,11 +26,12 @@ Couverts par la licence Apache 2.0 du dépôt. Ce sont des dessins vectoriels (S
 
 ## Parcours pédagogique (`parcours/`)
 
-Aucune image ni média extérieur : seulement du texte, des dessins CSS et les données de la frise.
+Aucune image ni média extérieur : seulement du texte, des dessins CSS et SVG et les données de la frise.
 
 | Élément | Origine | Licence |
 |---|---|---|
 | Frise (`data/timeline.json`) | dates, noms et agences tirés des registres des cinq sites ; chaque date garde la source citée par le site (titre, éditeur, adresse), affichée dans le tableau de la frise | faits sourcés ; mise en forme sous Apache 2.0 |
+| Drapeaux de la frise (`parcours/flags.js`) | dessins SVG simplifiés faits pour ce dépôt d'après les drapeaux nationaux et le drapeau européen (l'ESA et EUMETSAT portent le drapeau européen ; URSS ou Russie selon les dates, bascule au 26 décembre 1991) | drapeaux : domaine public ; dessins sous Apache 2.0 |
 | Repère « Spoutnik 1, 4 octobre 1957 » | [NASA NSSDCA, Sputnik 1 (1957-001B)](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1957-001B) | fait cité avec sa source |
 | Fiches pour la classe | textes écrits pour ce dépôt ; chiffres repris des fiches des sites, qui les sourcent ; physique générale sourcée en bas de chaque fiche ([NASA, Imagine the Universe!](https://imagine.gsfc.nasa.gov/science/toolbox/emspectrum_observatories1.html)) | Apache 2.0 |
 | Intitulés des programmes scolaires | cités (titres de thèmes seulement) avec un lien vers le texte officiel ou sa copie : [Éduscol, cycle 4](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4), [seconde, physique-chimie](https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/98/9/spe634_annexe_1062989.pdf), [première, enseignement scientifique](https://www.snes.edu/wp-content/uploads/ens_sci_com_annexe_1eg_bo.pdf), [terminale, enseignement scientifique](https://www.education.gouv.fr/sites/default/files/ensel807_annexe.pdf) | courte citation |
