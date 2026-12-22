@@ -83,8 +83,8 @@ function dayMat(){
     fragmentShader:'varying vec3 vW; void main(){ float h = normalize(vW).y; vec3 zen = vec3(0.16, 0.36, 0.68), hor = vec3(0.78, 0.85, 0.9), gnd = vec3(0.55, 0.6, 0.6);' +
       'vec3 c = h > 0.0 ? mix(hor, zen, pow(h, 0.45)) : mix(hor, gnd, smoothstep(0.0, 0.08, -h)); gl_FragColor = vec4(c, 1.0); }' });
 }
-/* PAS DE TIR IMAGINAIRE (fond 'pad', site Lanceurs) : sol, aire de béton, table de lancement, carneau, tour de service en treillis avec deux bras,
-   trois mâts paratonnerres. Ce n'est le pas de tir d'aucun lanceur réel ; tout est proportionné à la hauteur H du lanceur affiché. */
+/* PAS DE TIR IMAGINAIRE (fond 'pad', site Lanceurs) : sol, aire de béton, table de lancement, carneau ; épuré (ni tour ni mâts, qui cachaient
+   le lanceur quand la vue tourne). Ce n'est le pas de tir d'aucun lanceur réel ; tout est proportionné à la hauteur H du lanceur affiché. */
 function buildPad(){
   var box = new THREE.Box3().setFromObject(M.root), size = box.getSize(new THREE.Vector3());
   var H = size.y, W = Math.max(size.x, size.z), y0 = box.min.y;
@@ -101,20 +101,6 @@ function buildPad(){
   var pad = add(new THREE.CylinderGeometry(H * 0.75, H * 0.8, H * 0.008, 64), std(0x98968e), 0, base - H * 0.002, 0);
   add(new THREE.BoxGeometry(W * 1.5, hT, W * 1.5), std(0x45484d, 0.7), 0, base + hT / 2, 0);   /* table de lancement */
   add(new THREE.BoxGeometry(H * 0.6, H * 0.004, W * 0.7), std(0x202020), -W * 0.75 - H * 0.3, base + H * 0.001, 0);   /* carneau (sortie des jets) */
-  /* tour de service : quatre montants, un cadre à chaque palier, des croisillons */
-  var s = Math.max(W * 0.7, H * 0.12), tH = H * 1.08, tx = W / 2 + W * 0.35 + s / 2, steel = std(0x6a7078, 0.6), b = Math.max(s * 0.05, H * 0.004), n = Math.max(10, Math.round(tH / s * 1.6));
-  [[-1, -1], [-1, 1], [1, -1], [1, 1]].forEach(function(k){ add(new THREE.BoxGeometry(b, tH, b), steel, tx + k[0] * s / 2, base + tH / 2, k[1] * s / 2); });
-  for (var j = 0; j <= n; j++){ var y = base + tH * j / n;
-    add(new THREE.BoxGeometry(s, b * 0.8, b * 0.8), steel, tx, y, -s / 2); add(new THREE.BoxGeometry(s, b * 0.8, b * 0.8), steel, tx, y, s / 2);
-    add(new THREE.BoxGeometry(b * 0.8, b * 0.8, s), steel, tx - s / 2, y, 0); add(new THREE.BoxGeometry(b * 0.8, b * 0.8, s), steel, tx + s / 2, y, 0);
-    if (j < n){ var L = Math.hypot(s, tH / n), a = Math.atan2(tH / n, s), ym = y + tH / n / 2;
-      [-1, 1].forEach(function(zz){ var d = add(new THREE.BoxGeometry(L, b * 0.7, b * 0.7), steel, tx, ym, zz * s / 2); d.rotation.z = (j % 2 ? a : -a); });
-      [-1, 1].forEach(function(xx){ var d = add(new THREE.BoxGeometry(b * 0.7, b * 0.7, L), steel, tx + xx * s / 2, ym, 0); d.rotation.x = (j % 2 ? -a : a); }); } }
-  add(new THREE.BoxGeometry(s * 1.1, b, s * 1.1), steel, tx, base + tH, 0);
-  /* bras de service vers le lanceur (bras de l'équipage plus haut) */
-  [0.62, 0.86].forEach(function(f){ var x1 = tx - s / 2, x0 = W * 0.18; add(new THREE.BoxGeometry(x1 - x0, H * 0.012, H * 0.02), std(0x8a8f96, 0.6), (x0 + x1) / 2, base + H * f, 0); });
-  /* mâts paratonnerres */
-  [0.4, 2.5, 4.6].forEach(function(a){ var R = H * 2.8; add(new THREE.CylinderGeometry(H * 0.006, H * 0.012, H * 1.25, 8), steel, Math.cos(a) * R, base + H * 0.625, Math.sin(a) * R); });
   return g;
 }
 function setBackdrop(t){
